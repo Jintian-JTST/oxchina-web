@@ -5,8 +5,15 @@
 	<!--Required meta tags-->
 	<meta name="keywords" content="Oxford,China,Forum,牛津,中国,论坛" />
 	<meta charset="utf-8" />
-	<!-- <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /> -->
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 	<title>Oxford China Forum</title>
+	<meta name="description" content="The Oxford China Forum (OCF), founded in 2013, is a student academic organisation at the University of Oxford. The 14th Oxford China Forum, “Weaving the World”, takes place on 7 March 2027 at Saïd Business School." />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Oxford China Forum" />
+	<meta property="og:title" content="Oxford China Forum · Weaving the World" />
+	<meta property="og:description" content="The Oxford China Forum (OCF), founded in 2013, is a student academic organisation at the University of Oxford. The 14th Oxford China Forum, “Weaving the World”, takes place on 7 March 2027 at Saïd Business School." />
+	<meta property="og:url" content="https://oxfordchinaforum.org/" />
+	<meta property="og:image" content="https://oxfordchinaforum.org/assets/img/slider/forum14-en.webp" />
 	<!--Bootstrap CSS-->
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha256-LA89z+k9fjgMKQ/kq4OO2Mrf8VltYml/VES+Rg0fh20=" crossorigin="anonymous">
 	<!--Icon-->
@@ -23,6 +30,8 @@
 	<link rel="stylesheet" type="text/css" href="/assets/css/responsive.css" />
 	<link rel="stylesheet" href="/assets/css/style.css" />
 	<link rel="shortcut icon" href="/assets/img/favicon.ico" />
+	<link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
 	<style>
 		.title123 {
 			padding-bottom: 0px;
@@ -39,6 +48,14 @@
 			}
 		}
 	</style>
+<style>
+	.yt-box{position:relative;padding-top:56.25%;background:#000;cursor:pointer;margin-bottom:12px}
+	.yt-box img,.yt-box iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;object-fit:cover}
+	.yt-box .yt-play{position:absolute;top:50%;left:50%;width:64px;height:44px;margin:-22px 0 0 -32px;background:#600807;border-radius:10px;opacity:.9}
+	.yt-box .yt-play:after{content:"";position:absolute;left:26px;top:12px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
+	.yt-box:hover .yt-play{opacity:1}
+	.yt-title{font-size:15px;line-height:22px;margin-bottom:28px}
+</style>
 </head>
 
 <body scroll-behavior:smooth;="">
@@ -53,9 +70,7 @@
 						aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation"><span
 							class="navbar-toggler-icon"></span><span class="icon-menu"></span><span
 							class="icon-menu"></span><span class="icon-menu"></span></button>
-					<!--a href="index.html" class="navbar-brand"><img src="/assets/img/ocfWhite.png" alt=""
-							    style="max-height: 45.26px; display:" /></a-->
-					<a href="/" class="navbar-brand"><img src="https://static.oxchina.org/images/logo-horizontal.png" alt=""
+					<a href="/" class="navbar-brand"><img src="/assets/img/ocf-logo-red.svg" alt="Oxford China Forum"
 							style="max-width: 150px; display: none" /></a>
 				</div>
 				<div class="collapse navbar-collapse" id="main-navbar">
@@ -87,25 +102,15 @@
 				<li data-target="#main-slide" data-slide-to="0" class="active"></li>
 				<li data-target="#main-slide" data-slide-to="1"></li>
 				<li data-target="#main-slide" data-slide-to="2"></li>
-				<li data-target="#main-slide" data-slide-to="3"></li>
 			</ol>
 			<div class="carousel-inner">
 				<div class="carousel-item active">
-					<img class="d-block w-100 h-100" src="/assets/img/slider/slider1en.webp" alt="First slide" style="object-fit: contain;" />
-					<div class="carousel-caption d-md-block">
-						<!--p class="fadeInUp wow" data-wow-delay=".3s" style="font-size: 16px;font-family:sans-serif;text-shadow: 2px 2px 15px lightslategray;font-weight: lighter;-webkit-text-stroke:0.5px #751a0a;"></p>
-						<h1 class="wow fadeInDown heading" data-wow-delay=".4s"> <p style="font-size: 23px;font-family:sans-serif;text-shadow: 2px 2px 15px lightgray;font-weight: 900;-webkit-text-stroke:0.25px #600807;">Today's Youth, Tomorrow's World</p></h1>
-            <h1 class="wow fadeInDown heading" data-wow-delay=".4s"> <p style="font-size: 37px;font-family:sans-serif;text-shadow: 2px 2px 15px lightslategray;font-weight: 900;-webkit-text-stroke:0.25px #600807;">2021 The 8th Oxford China Forum</p></h1-->
-						<!--a href="#sections" class="fadeInLeft wow btn btn-common btn-lg slide_btn" data-wow-delay="1s">See Our Panels</a-->
-					</div>
-				</div>
-				<div class="carousel-item">
-					<img class="d-block w-100 h-100" src="/assets/img/slider/sandel-en.webp" alt="Second slide" style="object-fit: contain;" />
+					<img class="d-block w-100 h-100" src="/assets/img/slider/forum14-en.webp" alt="Weaving the World: the 14th Oxford China Forum, 7 March 2027, Saïd Business School" style="object-fit: contain;" />
 					<div class="carousel-caption d-md-block">
 					</div>
 				</div>
 				<div class="carousel-item">
-					<img class="d-block w-100 h-100" src="/assets/img/slider/slider2.webp" alt="Third slide" style="object-fit: cover; object-position: center;" />
+					<img class="d-block w-100 h-100" src="/assets/img/slider/slider2.webp" alt="Ban Ki-moon" style="object-fit: cover; object-position: center;" />
 					<div class="carousel-caption d-md-block">
 						<h1 class="wow fadeInUp heading"
 							style="-webkit-text-stroke:0.45px #600807;font-size: 1.09375rem;" data-wow-delay=".6s">Ban
@@ -118,12 +123,9 @@
 					</div>
 				</div>
 				<div class="carousel-item">
-					<img class="d-block w-100 h-100" src="/assets/img/slider/slider3.webp" alt="Fourth slide" style="object-fit: cover; object-position: center;" />
-					<!--video class="d-block w-100" autoplay="autoplay" loop="loop" alt="Fourth slide" />  #视频slider
+					<img class="d-block w-100 h-100" src="/assets/img/slider/slider3.webp" alt="Louise Richardson" style="object-fit: cover; object-position: center;" />
+					<!--video class="d-block w-100" autoplay="autoplay" loop="loop" alt="Louise Richardson" />  #视频slider
 							<source src="/assets/img/slider/slider3.webm" type="video/webm">
-							<source src="/assets/img/slider/slider3.3gp" type="video/3gpp">
-						  <source src="/assets/img/slider/slider3.mp4" type="video/mp4">
-							<source src="/assets/img/slider/slider3.Ogg" type="video/ogg">
 						</video-->
 					<div class="carousel-caption d-md-block" style="margin-top: -2em">
 						<!--h1 class="wow bounceIn heading" data-wow-delay=".7s"><p style="font-size: 40px;font-family:sans-serif;-webkit-text-stroke:0.45px #600807;font-weight: 900;">"The Forum’s mission ... closely matches Oxford’s mission to advance and disseminate learning on a global scale"</p></h1>
@@ -139,15 +141,7 @@
 							class="fadeInUp wow btn btn-common btn-lg slide_btn" data-wow-delay=".8s">Click for more</a> -->
 					</div>
 				</div>
-				<!--div class="carousel-item">
-	    <img class="d-block w-100" src="/assets/img/slider/slider4.webp" alt="Fifth slide" />
-	    <div class="carousel-caption d-md-block">						
-	  	<h1 class="wow fadeInUp heading" style="-webkit-text-stroke:0.45px #600807;" data-wow-delay=".6s">"The World Belongs To The Youths, <br /> And We Are The Youths"</h1>
-	        <p class="fadeInUp wow" data-wow-delay=".3s">Harry Liang <br /> President, Oxford China Forum</p>
-	      <a href="https://mp.weixin.qq.com/s/-gI_FWqRphQt5aiHWPLRKg" target = “_blank” class="fadeInUp wow btn btn-border btn-lg slide_btn click123"
-	        data-wow-delay=".8s">了解更多</a>
-	    </div>
-	  </div-->
+				
 			</div>
 			<!--div class="popup" id="Cancelled">
         <div class="popup-inner">
@@ -193,11 +187,7 @@
 					<h5 class="text123">To present China's multiple facets, reduce confusion and eliminate prejudice.
 					</h5>
 					<h5 class="title123">History</h5>
-					<h5 class="margin_whensmall text123">Founded in 2013, Oxford China Forum (OCF) is a student-run
-						annual
-						conference, bringing together scholars, professionals in their respective fields, and university
-						students
-						across the UK.</h5>
+					<h5 class="margin_whensmall text123">Founded in 2013, the Oxford China Forum (OCF) is an officially registered and recognised student academic organisation at the University of Oxford. It has since grown into one of the largest and most academically rigorous China-focused forums in the United Kingdom.</h5>
 					<a style="color:white" class="mid_whensmall btn btn-common wow fadeInRight" data-wow-delay="0.9s"
 						href="#view_all_his">Read All</a>
 				</div>
@@ -205,28 +195,20 @@
 			<div class="row">
 				<div class="col-12">
 					<div class="section-title-header text-center" style="margin-bottom: 50px">
-						<h1 class="section-title wow fadeInRight" id="ocf" data-wow-delay="0.5s">OCF 2022</h1>
+						<h1 class="section-title wow fadeInRight" id="ocf" data-wow-delay="0.5s">OCF 2027</h1>
 					</div>
 				</div>
 				<div class="col-md-6 col-lg-6 col-12 wow fadeInRight" data-wow-delay="0.5s">
-					<h5 class="title123" style="margin-bottom: 10px;">Transcending Boundaries</h5>
+					<h5 class="title123" style="margin-bottom: 10px;">Weaving the World</h5>
 					<h5 class="text123" style="line-height: 2rem;">
-						In our lives, boundaries are ominipresent. While boundaries are useful tools
-						that help us better define and understand the world, at times, they divide
-						different fields, industries, countries, and human relations in such a way that
-						not only limits people's ability to understand and empathise with each other,
-						but also impedes our imagination of the future.
-						Let us break out of the constraints of traditions, and together look upon a world of
-						infinite opportunities by transcending boundaries.
-						<!--/h5>
-          <h5 class="text123" style="line-height: 1.4375rem;"-->
+						“To weave heaven and earth is called <i>wen</i>” (<i>Zuo Zhuan</i>). Warp and weft cross to form a fabric, and our shared life takes shape through connection and arrangement. The 14th Oxford China Forum asks how technology, capital, institutions and culture interact, and how a vast and diverse world can find an order for living together.
 					</h5>
 					<a style="color:white; margin-bottom:30px !important;"
 						class="mid_whensmall btn btn-common wow fadeInRight" data-wow-delay="0.9s"
 						href="#view_all_ocf">Read All</a>
 				</div>
 				<div class="col-md-6 col-lg-6 col-12 wow fadeInRight" data-wow-delay="0.3s">
-					<img id="about-logo" class="img-fluid " src="/assets/img/about/about2en.webp" alt=""
+					<img id="about-logo" class="img-fluid " src="/assets/img/about/forum14-banner-en.webp" alt="Weaving the World: the 14th Oxford China Forum, 7 March 2027, Saïd Business School"
 						style="margin-bottom: 20px;object-fit: contain;" />
 				</div>
 				<!--div class="row">
@@ -251,69 +233,21 @@
 				<div class="popup" id="view_all_his">
 					<div class="popup-inner">
 						<div class="popup__text" style="width: 100%">
-							<p>Vision:<br /> To establish an international platform that enhances the exchanges of ideas
-								between China and
-								the world. We aim to provide an insight into the shifting economic, political, and
-								cultural landscapes of
-								China through gathering outstanding politicians, entrepreneurs, other industry
-								professionals, students, and
-								scholars for an equal dialogue. <br /><br /> Mission:<br /> To inspire and enhance human
-								bonding by the
-								sharing of ideas. We believe that diverse and equal exchanges can bring us closer to
-								each other. By
-								initiating a cross-border, cross-age, and cross-disciplinary discussion on China, we
-								strike to strength
-								construction and understanding, while eliminating confusion and prejudice.<br /><br />
-								History:<br />
-								Founded in 2013, Oxford China Forum (OCF) is a student-run annual conference aiming to
-								provide insight into
-								modern China. Except for the annual forum, OCF has developed a series of offline
-								activities including
-								lectures, Q&amp;A sessions, screenings and journal, and multiple online platforms.<br />
-								As one of the most
-								influential forums on China in Europe, OCF aspires to bring together scholars,
-								professionals in their
-								respective fields, and university students across the UK. In the past two years, OCF has
-								been live
-								broadcasted by iFeng.com, receiving two million views online. Our past speakers include:
-								Kevin Rudd, former
-								Prime Minister of Australia; Sir Christopher Hum, former British Ambassador to China; Xu
-								Xiaoping, founder
-								of Zhenfund; Li Zexiang, chairman of DJI; Liu Zihao, vice-president of jd.com; among
-								many others. We have
-								also had the pleasure to host distinguished novelists like Yan Geling and Feng Tang,
-								accomplished artists
-								like Jin Xing and Xu Bing, and leading scholars like Prof. Rana Mitter and Prof.
-								Nicholas Bunnin</p>
-						</div>
+					<p>Vision:<br /> To establish an international platform that enhances the exchange of ideas between China and the world. We aim to provide insight into the shifting economic, political and cultural landscapes of China by bringing together outstanding politicians, entrepreneurs, industry professionals, students and scholars for an equal dialogue. <br /><br /> Mission:<br /> To enhance understanding of China and to reduce confusion and prejudice. We believe that diverse and equal exchanges bring people closer together.<br /><br /> History:<br />Founded in 2013, the Oxford China Forum (OCF) is an officially registered and recognised student academic organisation at the University of Oxford. It has since grown into one of the largest and most academically rigorous China-focused forums in the United Kingdom. OCF is committed to bringing together leading experts on China-related issues and Chinese and international students from across the UK to engage in in-depth discussions on a rapidly changing China. Previous editions of the Forum have been livestreamed globally on platforms including Sohu, Douyin and Phoenix New Media, attracting a cumulative audience of more than 10 million views.<br /><br />Over the years, we have had the privilege of welcoming more than 300 distinguished guests, including former United Nations Secretary-General Ban Ki-moon; former Prime Minister of Australia Kevin Rudd; Sir Christopher Hum, former British Ambassador to China; Sir Vince Cable, former UK Secretary of State for Business, Innovation and Skills; Xu Xiaoping, founder of ZhenFund; Harvard political philosopher Michael Sandel; anthropologist Xiang Biao; Zhang Weiwei, Director of the China Institute at Fudan University; UCLA anthropologist Yan Yunxiang; film director Xie Fei; artist Xu Bing; writers Xu Zhiyuan and Nanpai Sanshu; and Li Zexiang, Chairman of DJI.</p>
+				</div>
 						<a class="popup__close" href="#NULL">X</a>
 					</div>
 				</div>
 				<div class="popup" id="view_all_ocf">
 					<div class="popup-inner">
 						<div class="popup__text" style="width: 100%">
-							<p>
-								During OCF 2021, with a topic of "Today's Youth, Tomorrow's World," we have
-								focused our discussion on the younger generation, seeking to portray the
-								contemporary Chinese youth from multiple angles. In 2022, we will take a step
-								further. Instead of limiting our scope to the younger generation, we seek to
-								expand our discourse to explore various boundaries in the world, as well as
-								ways in which we could bridge the differences and transcend the boundaries.
-							</p>
-							<p>
-								In our lives, boundaries are ominipresent. While boundaries are useful tools that
-								help us better define and understand the world, at times, they divide different
-								fields, industries, countries, and human relations in such a way that not only
-								limits people's ability to understand and empathise with each other, but also
-								impedes our imagination of the future. A challenge (and opportunity) for
-								today's youth is to recognise, bridge, and shatter these boundaries. By
-								facilitating discussion between disciplines; by encouraging communication
-								between generations; by pulverising misunderstandings between countries; by
-								exploring the line between the reality and the virtual, we may set off to
-								overcome the numerous boundaries in the world. Boundary is just another human
-								construct. Let us break out of the constraints of traditions, and together look
-								upon a world of infinite opportunities by transcending boundaries.
-							</p>
+						<p><b>Weaving the World: A Shared Future for Technology, Institutions and Civilisation</b></p>
+						<p>The <i>Zuo Zhuan</i> says that “to weave heaven and earth is called <i>wen</i>”. Threads crossing one another give a fabric its structure and pattern. We return to this classical image to understand the world we live in today, where technology, institutions and civilisations all cross borders.</p>
+						<p><b>Technology: innovation and human development.</b> Technology keeps extending the limits of human knowledge and changes how we understand our own abilities. When machines complete tasks on their own and knowledge is produced in new ways, we must ask how individual experience is understood and how human value is respected. The world technology opens up should become one that people can understand, take part in and live in.</p>
+						<p><b>Institutions: shared order and trust.</b> As the reach of human action grows, rights, responsibilities and ways of cooperating must adjust. Rules should be open to question, and cooperation should withstand disagreement. Trust grows as institutions explain, respond and keep their commitments.</p>
+						<p><b>Civilisation: understanding and coexistence amid difference.</b> Encounters between cultures help us notice the blind spots in our own, while respect for difference keeps the world culturally rich.</p>
+						<p><b>China and the world.</b> China’s history offers rich experience for understanding development and continuity, and the knowledge of the wider world keeps broadening how China is understood. The 14th Oxford China Forum brings together experience from different regions, disciplines and generations in one conversation.</p>
+						<p><b>Sunday 7 March 2027 · Saïd Business School, University of Oxford.</b> Panels and speakers will be announced soon.</p>
 						</div>
 						<a class="popup__close" href="#NULL">X</a>
 					</div>
@@ -323,8 +257,6 @@
         <div class="popup__text" style="width: 100%">
           <video width="100%" height="100%" controls="controls">
 						<source src="/assets/img/highlights.webm" type="video/webm">
-            <source src="/assets/img/highlights.mp4" type="video/mp4">
-						<source src="/assets/img/highlights.Ogg" type="video/ogg">
 					</video>
         </div>
         <a class="popup__close" href="#NULL">X</a>
@@ -338,110 +270,89 @@
 			<div class="row" style="padding-bottom: 0px;">
 				<div class="col-12">
 					<div class="section-title-header text-center">
-						<h1 class="section-title wow fadeInUp" data-wow-delay="0.2s"><!--id="time" -->Panels in OCF 2022
-						</h1>
+						<h1 class="section-title wow fadeInUp" data-wow-delay="0.2s"><!--id="time" -->Panels in OCF 2027</h1>
 					</div>
 				</div>
 			</div>
-			<div class="row services-wrapper" style="margin-top:10px;padding: 20px;">
-				<!--Services item-->
+			<div class="row services-wrapper justify-content-center" style="margin-top:10px;padding: 20px;">
 				<div class="col-md-3 col-lg-3 col-6 padding-none">
 					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/CU.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Interdiciplinary Studies</h3>
-							<p class="section123">Transcending Boundaries of Knowledge: The Challenges and Future of Interdisciplinary Studies
-							</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/COOP.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Energy and International Relations</h3>
-							<p class="section123">Energy & Climate Change: Catalyzing Sino-UK Cooperation</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/CITY.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>The Country and the City</h3>
-							<p class="section123">Rethink Countryside: A 21st-Century Revisit of the Backbone of Civilisation</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/WLD.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Overseas Chinese</h3>
-							<p class="section123">Telling Stories of Migration and Belonging: An Overseas Chinese History</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/AGE.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Ageing Society</h3>
-							<p class="section123">A Symphony of Time: Redefining Youth and Age in Population Ageing Discourses</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/VR.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Sci-Fi and Technology</h3>
-							<p class="section123">A Conversation Between the Scientific, Ethical, and Literary</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
-						<div class="">
-							<img class="icon123" src="/assets/img/about/MIC.webp" alt="" />
-						</div>
-						<div class="services-content px-3">
-							<h3>Virtual Idols Seminar</h3>
-							<p class="section123">From Mythologies to Metaverse: The Evolution of Virtual Idols</p>
-						</div>
-					</div>
-				</div>
-				<!--Services item-->
-				<div class="col-md-3 col-lg-3 col-6 padding-none">
-					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
 						<div class="">
 							<img class="icon123" src="/assets/img/about/CRE.webp" alt="" />
 						</div>
 						<div class="services-content px-3">
-							<h3>Art in New Media Age Seminar</h3>
-							<p class="section123">Who Owns Art: Rediscovering the Creation, Reproduction, and Derivatives of Art In New Media Era</p>
+							<h3>Arts & Culture</h3>
+							<p class="section123">From traditional craft to contemporary creation: how Chinese art is seen and retold across cultures, and how cultural heritage enters everyday life.</p>
 						</div>
 					</div>
 				</div>
-				<!--Services item-->
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/ELEC.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Green Energy</h3>
+							<p class="section123">Hydrogen, new energy and climate governance: how Chinese industry takes part in the global energy transition.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/SCI.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Innovation & Entrepreneurship</h3>
+							<p class="section123">Technological innovation, venture capital and Chinese companies going global: turning new technology into lasting value.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.2s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/SEM.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Law & Justice</h3>
+							<p class="section123">AI-assisted adjudication, digital governance and cross-border rules: safeguarding due process and individual rights.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/FILM.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Media & Film</h3>
+							<p class="section123">From film and online subcultures to platform communication: how stories of contemporary China are told and watched.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/CU.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Digital Humanities</h3>
+							<p class="section123">From digitising classical texts to cultural data analysis: how digital technology changes humanities research.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-3 col-lg-3 col-6 padding-none">
+					<div class="services-item wow fadeInDown" data-wow-delay="0.4s">
+						<div class="">
+							<img class="icon123" src="/assets/img/about/EDU.webp" alt="" />
+						</div>
+						<div class="services-content px-3">
+							<h3>Education</h3>
+							<p class="section123">Digital education, educational equity and talent in the age of AI, and how learners keep thinking independently.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 text-center"><p style="margin-top:20px">* Provisional panel themes. Panel topics and speakers will be announced soon.</p></div>
 			</div>
 		</div>
 	</section>
@@ -457,7 +368,7 @@
 							<i class="lni-map"></i>
 						</div>
 						<p>Location</p>
-						<span>Online</span>
+						<span>Saïd Business School, Oxford</span>
 					</div>
 				</div>
 				<!--Counter Item-->
@@ -466,59 +377,34 @@
 						<div class="icon">
 							<i class="lni-timer"></i>
 						</div>
-						<p>Time</p>
-						<span>18/03/2022 - 21/03/2022</span>
+						<p>Date</p>
+						<span>Sunday 7 March 2027</span>
 					</div>
 				</div>
 				<!--Counter Item-->
 				<div class="col-md-6 col-lg-3 col-6 work-counter-widget text-center">
-					<div class="counter wow fadeInRight" data-wow-delay="0.6s">
+					<div class="counter wow fadeInRight" data-wow-delay="0.3s">
 						<div class="icon">
 							<i class="lni-users"></i>
 						</div>
-						<p>Over 30 renowned guests</p>
-						<span>Scholar, entrepreneurs and professionals</span>
+						<p>Over 300 past guests</p>
+						<span>Scholars, entrepreneurs and policymakers</span>
 					</div>
 				</div>
 				<!--Counter Item-->
 				<div class="col-md-6 col-lg-3 col-6 work-counter-widget text-center">
-					<div class="counter wow fadeInRight" data-wow-delay="0.6s">
+					<div class="counter wow fadeInRight" data-wow-delay="0.3s">
 						<div class="icon">
 							<i class="lni-coffee-cup"></i>
 						</div>
-						<p>8 Panels and Seminars</p>
+						<p>7 panel themes</p>
+						<span>Speakers to be announced</span>
 					</div>
 				</div>
 			</div>
 		</div>
 	</section>
 	<!--Counter Area End-->
-	<!-- Book Promotion Start -->
-	<section id="book-promotion" class="section-padding" style="background: #f3f4f3">
-		<div class="container">
-			<div class="row">
-				<div class="col-12">
-					<div class="section-title-header text-center" style="margin-bottom: 50px">
-						<h1 class="section-title wow fadeInRight" data-wow-delay="0.5s">Recommended Reading</h1>
-					</div>
-				</div>
-				<div class="col-12 wow fadeInRight py-4" data-wow-delay="0.3s">
-					<img id="sandel-book" class="img-fluid " src="/assets/img/about/sandel-en.webp" alt="" />
-				</div>
-				<div class="col-md-6 col-lg-3 col-12 wow fadeInRight" data-wow-delay="0.4s">
-					<img id="sandel-pic" class="img-fluid " src="/assets/img/about/sandel-pic.webp" alt=""
-						style="margin-bottom: 20px;object-fit: cover; object-position: top;" />
-				</div>
-				<div class="col-md-6 col-lg-9 col-12 wow fadeInRight" data-wow-delay="0.5s">
-					<h5 class="title123" style="margin-bottom: 10px;">About the Author</h5>
-					<h5 class="text123" style="font-size: 18px">Michael Sandel teaches political philosophy at Harvard University. His writings—on justice, ethics, democracy, and markets--have been translated into 27 languages. His course “Justice” is the first Harvard course to be made freely available online and on television. It has been viewed by tens of millions of people around the world, including in China, where Sandel was named the “most influential foreign figure of the year.” (China Newsweek).</h5>
-					<a target="_blank" style="color:white" class="mid_whensmall btn btn-common wow fadeInRight" data-wow-delay="0.9s"
-						href="https://www.penguin.co.uk/books/313112/the-tyranny-of-merit/9780141991177.html">Learn More</a>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- Book Promotion End -->
 	<!-- INFO Section Start -->
 	<div class="popup" id="kr">
 		<div class="popup-inner">
@@ -1791,6 +1677,21 @@
 		</div>
 	</section>
 	<!--Sponsors Section End-->
+	<!--Videos Section Start-->
+	<section id="videos" class="section-padding" style="background-color: rgb(243, 244, 243);">
+		<div class="container">
+			<div class="row">
+				<div class="col-12">
+					<div class="section-title-header text-center">
+						<h1 class="section-title wow fadeInUp" data-wow-delay="0.1s">Videos</h1>
+					</div>
+				</div>
+			</div>
+			<div class="row" style="padding: 20px 0 0;"><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="kPSVeJgY2XQ" role="button" tabindex="0" aria-label="Play: 2022 · OCF 2022 — Day 1"><img src="https://i.ytimg.com/vi/kPSVeJgY2XQ/hqdefault.jpg" alt="2022 · OCF 2022 — Day 1" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">OCF 2022 · Day 1</h5></div><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="1x5-HFpVA54" role="button" tabindex="0" aria-label="Play: 2022 · OCF 2022 — Day 3 (Part 2)"><img src="https://i.ytimg.com/vi/1x5-HFpVA54/hqdefault.jpg" alt="2022 · OCF 2022 — Day 3 (Part 2)" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">OCF 2022 · Day 3 (Part 2)</h5></div><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="v_5ueO8YJdc" role="button" tabindex="0" aria-label="Play: 2018 · Opening Ceremony and Keynote Speech"><img src="https://i.ytimg.com/vi/v_5ueO8YJdc/hqdefault.jpg" alt="2018 · Opening Ceremony and Keynote Speech" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">2018 · Opening Ceremony and Keynote Speech</h5></div><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="BAwlstlMcYQ" role="button" tabindex="0" aria-label="Play: 2019 · Film Panel"><img src="https://i.ytimg.com/vi/BAwlstlMcYQ/hqdefault.jpg" alt="2019 · Film Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">2019 · Film Panel</h5></div><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="s0VUHjefoEk" role="button" tabindex="0" aria-label="Play: 2019 · Technology Panel"><img src="https://i.ytimg.com/vi/s0VUHjefoEk/hqdefault.jpg" alt="2019 · Technology Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">2019 · Technology Panel</h5></div><div class="col-md-6 col-lg-4 col-12"><div class="yt-box" data-yt="t1URTKw_450" role="button" tabindex="0" aria-label="Play: 2020 · Learning from Chinese Philosophy with Prof. Bryan Van Norden"><img src="https://i.ytimg.com/vi/t1URTKw_450/hqdefault.jpg" alt="2020 · Learning from Chinese Philosophy with Prof. Bryan Van Norden" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">2020 · Learning from Chinese Philosophy with Prof. Bryan Van Norden</h5></div></div>
+			<div class="text-center"><a href="https://www.youtube.com/@OxfordChinaForum/videos" target="_blank" rel="noopener" style="color:white" class="btn btn-common">More on our YouTube channel</a></div>
+		</div>
+	</section>
+	<!--Videos Section End-->
 	<!--Gallary Section Start-->
 	<section id="gallery" class="section-padding" style="background-color: rgb(255, 255, 255);">
 		<div class="container">
@@ -1805,7 +1706,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl1.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl1.webp" alt="" /></a>
+										src="/assets/img/gallery/hl1.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1813,7 +1714,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl2.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl2.webp" alt="" /></a>
+										src="/assets/img/gallery/hl2.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1821,7 +1722,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl3.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl3.webp" alt="" /></a>
+										src="/assets/img/gallery/hl3.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1829,7 +1730,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl4.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl4.webp" alt="" /></a>
+										src="/assets/img/gallery/hl4.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1837,7 +1738,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl5.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl5.webp" alt="" /></a>
+										src="/assets/img/gallery/hl5.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1845,7 +1746,7 @@
 						<div class="gallery-box">
 							<div class="img-thumb">
 								<a class="lightbox" href="/assets/img/gallery/hl6.webp"><img class="img-fluid gallery-img"
-										src="/assets/img/gallery/hl6.webp" alt="" /></a>
+										src="/assets/img/gallery/hl6.webp" alt="Scene from a past Oxford China Forum" /></a>
 							</div>
 						</div>
 					</div>
@@ -1859,44 +1760,34 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-6 col-lg-6 col-sm-12 col-12 wow fadeInUp" data-wow-delay="0.2s">
-					<h3><img src="https://static.oxchina.org/images/logo-horizontal.png" alt=""
-							style="transform:translate(-15px,-10px); max-height: 80px" /></h3>
-					<p>Oxford China Forum (OCF) strike to provide an international platform that enhances the exchanges
-						of ideas
-						between China and the world. We believe that diverse and equal sharing can bring us closer to
-						each other,
-						strength construction and understanding, and eliminate confusion and prejudice.</p>
+					<h3><img src="/assets/img/ocf-logo-white.svg" alt="Oxford China Forum" style="max-height: 80px; margin-bottom: 10px" /></h3>
+					<p>Founded in 2013, the Oxford China Forum (OCF) is an officially registered and recognised student academic organisation at the University of Oxford. It has since grown into one of the largest and most academically rigorous China-focused forums in the United Kingdom. We aim to build an international platform that enhances the exchange of ideas between China and the world.</p>
 					<p><br /></p>
-					<a href="https://www.facebook.com/oxfordchinaforum/posts/1319077818242072" style="color:white"
-						class="btn btn-border wow fadeInUp" data-wow-delay=".6s">Join Us</a>
+					<a href="mailto:president@oxfordchinaforum.org" style="color:white" class="btn btn-border wow fadeInUp" data-wow-delay=".6s">Join Us</a>
 				</div>
 				<div class="col-md-4 col-lg-4 col-sm-6 col-6 wow fadeInUp" data-wow-delay="0.4s">
 					<h3>Contacts</h3>
 					<div class="widget">
 						<div class="newsletter-wrapper">
 							<ul style="color:white">
-								<li>Email: <br /><a href="mailto:president@oxchina.org">president@oxchina.org</a></li>
-								<li>Location: <br />The Oxford Union,Frewin Court <br />Oxford | OX1 3JB</li>
+								<li>Email: <br /><a href="mailto:president@oxfordchinaforum.org">president@oxfordchinaforum.org</a></li>
+								<li>Location: <br />University of Oxford<br />Oxford, United Kingdom</li>
 							</ul>
 						</div>
 					</div>
-					<!--/.widget-->
 					<div class="widget">
 						<h5 class="widget-title">Follow Us</h5>
 						<ul class="footer-social">
-							<li><a class="facebook" href="https://www.facebook.com/oxfordchinaforum"><i
-										class="lni-facebook-filled"></i></a></li>
-							<li><a class="twitter" href="https://twitter.com/oxchinaforum"><i
-										class="lni-twitter-filled"></i></a></li>
+							<li><a class="facebook" href="https://www.facebook.com/oxfordchinaforum" target="_blank" rel="noopener" aria-label="Facebook"><i class="lni-facebook-filled"></i></a></li>
+							<li><a class="instagram" href="https://www.instagram.com/oxfordchinaforumocf/" target="_blank" rel="noopener" aria-label="Instagram"><i class="lni-instagram-filled"></i></a></li>
+							<li><a class="youtube" href="https://www.youtube.com/@OxfordChinaForum/videos" target="_blank" rel="noopener" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-2px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li>
+							<li><a class="podcast" href="https://www.xiaoyuzhoufm.com/podcast/6759f8d2bdb9877a97319747" target="_blank" rel="noopener" aria-label="Podcast"><i class="lni-mic"></i></a></li>
 						</ul>
 					</div>
 				</div>
 				<div class="col-md-2 col-lg-2 col-sm-4 col-6 wow fadeInUp" data-wow-delay="0.6s">
 					<h3>WeChat Official Account</h3>
-					<img style="margin-bottom:20px" src="/assets/img/qrcode.jpg" alt="" />
-					<p style="padding-right:0;width: 100px;">Website feedback：</p>
-					<p><a href="mailto:it@oxchina.org">it@oxchina.org</a>
-						<a href="mailto:jiaming.yu@jesus.ox.ac.uk">jiaming.yu@jesus.ox.ac.uk</a></p>
+					<p style="color:#fff">Search “OCF论坛” on WeChat<br />Assistant: Oxford_China_Forum</p>
 				</div>
 			</div>
 		</div>
@@ -1907,7 +1798,7 @@
 			<div class="row" style="padding-bottom: 0px;">
 				<div class="col-md-12">
 					<div class="site-info">
-						<p>Developed by 123, Modified by George.</p>
+						<p>© 2013–2026 Oxford China Forum</p>
 					</div>
 				</div>
 			</div>
@@ -1940,6 +1831,19 @@
 	<script src="https://cdn.jsdelivr.net/npm/slicknav@1.0.8/dist/jquery.slicknav.min.js" integrity="sha256-bxQv21IuvV/JNkAStWgwWa/4wITqwOlH5qdBxBeloGQ=" crossorigin="anonymous"></script>
 	<script src="/assets/js/nivo-lightbox.js"></script>
 	<script src="/assets/js/main.js"></script>
+<script>
+	document.addEventListener('click', function (e) {
+		var b = e.target.closest('.yt-box');
+		if (!b || b.querySelector('iframe')) return;
+		var f = document.createElement('iframe');
+		f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
+		f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+		f.allowFullscreen = true;
+		f.title = b.getAttribute('aria-label');
+		b.innerHTML = '';
+		b.appendChild(f);
+	});
+</script>
 </body>
 
 </html>

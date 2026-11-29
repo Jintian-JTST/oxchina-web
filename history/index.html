@@ -4,8 +4,15 @@
 <head>
   <!-- Required meta tags -->
   <meta charset="utf-8" />
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <title>Oxford China Forum</title>
+	<meta name="description" content="The Oxford China Forum (OCF), founded in 2013, is a student academic organisation at the University of Oxford. The 14th Oxford China Forum, “Weaving the World”, takes place on 7 March 2027 at Saïd Business School." />
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Oxford China Forum" />
+	<meta property="og:title" content="Oxford China Forum · Weaving the World" />
+	<meta property="og:description" content="The Oxford China Forum (OCF), founded in 2013, is a student academic organisation at the University of Oxford. The 14th Oxford China Forum, “Weaving the World”, takes place on 7 March 2027 at Saïd Business School." />
+	<meta property="og:url" content="https://oxfordchinaforum.org/history/" />
+	<meta property="og:image" content="https://oxfordchinaforum.org/assets/img/slider/forum14-en.webp" />
   <!-- Bootstrap CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha256-LA89z+k9fjgMKQ/kq4OO2Mrf8VltYml/VES+Rg0fh20=" crossorigin="anonymous">
   <!-- Icon -->
@@ -21,9 +28,18 @@
   <!-- Responsive Style -->
   <link rel="stylesheet" type="text/css" href="/assets/css/responsive.css" />
   <!-- History Style -->
-  <link rel="stylesheet" type="text/css" href="/assets/css/his.css" />
   <link rel="stylesheet" href="/assets/css/style.css" />
   <link rel="shortcut icon" href="/assets/img/favicon.ico" />
+	<link rel="icon" type="image/png" href="/assets/img/favicon.png" />
+	<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+<style>
+	.yt-box{position:relative;padding-top:56.25%;background:#000;cursor:pointer;margin-bottom:12px}
+	.yt-box img,.yt-box iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;object-fit:cover}
+	.yt-box .yt-play{position:absolute;top:50%;left:50%;width:64px;height:44px;margin:-22px 0 0 -32px;background:#600807;border-radius:10px;opacity:.9}
+	.yt-box .yt-play:after{content:"";position:absolute;left:26px;top:12px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
+	.yt-box:hover .yt-play{opacity:1}
+	.yt-title{font-size:15px;line-height:22px;margin-bottom:28px}
+</style>
 </head>
 
 <body>
@@ -38,7 +54,7 @@
 						aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation"><span
 							class="navbar-toggler-icon"></span><span class="icon-menu"></span><span
 							class="icon-menu"></span><span class="icon-menu"></span></button>
-					<a href="/" class="navbar-brand"><img src="https://static.oxchina.org/images/logo-horizontal.png" alt=""
+					<a href="/" class="navbar-brand"><img src="/assets/img/ocf-logo-red.svg" alt="Oxford China Forum"
 							style="max-width: 150px; display: none" /></a>
 				</div>
 				<div class="collapse navbar-collapse" id="main-navbar">
@@ -1746,8 +1762,43 @@
         <div class="schedule-tab-title col-md-3 col-lg-3 col-6">
           <div class="table-responsive">
             <ul class="nav nav-tabs" id="myTab" role="tablist">
-              <li class="nav-item"><a class="nav-link active" id="2021-tab" data-toggle="tab" href="#2021" role="tab"
-                  aria-controls="2021" aria-expanded="true">
+              <li class="nav-item"><a class="nav-link active" id="2026-tab" data-toggle="tab" href="#2026" role="tab"
+                  aria-controls="2026" aria-expanded="true">
+                  <div class="item-text">
+                    <h4>2026</h4>
+                    <h5>Light Rising from the Earth</h5>
+                  </div>
+                </a></li>
+              <li class="nav-item"><a class="nav-link" id="2025-tab" data-toggle="tab" href="#2025" role="tab"
+                  aria-controls="2025">
+                  <div class="item-text">
+                    <h4>2025</h4>
+                    <h5>Convergence and Openness</h5>
+                  </div>
+                </a></li>
+              <li class="nav-item"><a class="nav-link" id="2024-tab" data-toggle="tab" href="#2024" role="tab"
+                  aria-controls="2024">
+                  <div class="item-text">
+                    <h4>2024</h4>
+                    <h5>From the Small to the Significant</h5>
+                  </div>
+                </a></li>
+              <li class="nav-item"><a class="nav-link" id="2023-tab" data-toggle="tab" href="#2023" role="tab"
+                  aria-controls="2023">
+                  <div class="item-text">
+                    <h4>2023</h4>
+                    <h5>Adapting to Change</h5>
+                  </div>
+                </a></li>
+              <li class="nav-item"><a class="nav-link" id="2022-tab" data-toggle="tab" href="#2022" role="tab"
+                  aria-controls="2022">
+                  <div class="item-text">
+                    <h4>2022</h4>
+                    <h5>Transcending Boundaries</h5>
+                  </div>
+                </a></li>
+              <li class="nav-item"><a class="nav-link" id="2021-tab" data-toggle="tab" href="#2021" role="tab"
+                  aria-controls="2021">
                   <div class="item-text">
                     <h4>2021</h4>
                     <h5>Today's Youth, Tomorrow's World</h5>
@@ -1778,16 +1829,191 @@
               <li class="nav-item"><a class="nav-link" id="2017-tab" data-toggle="tab" href="#2017" role="tab"
                   aria-controls="2017">
                   <div class="item-text">
-                    <h4>2013</h4>
-                    <h5>Working on it...</h5>
+                    <h4>2013–14</h4>
+                    <h5>The First Forums</h5>
                   </div>
                 </a></li>
             </ul>
           </div>
         </div>
         <div class="schedule-tab-content col-md-9 col-lg-9 col-6 clearfix">
-          <div class="tab-content" id="myTabContent" style="    width: 825px !important;">
-            <div class="tab-pane fade show active" id="2021" role="tabpanel" aria-labelledby="2021-tab">
+          <div class="tab-content" id="myTabContent" style="width:100%">
+            <div class="tab-pane fade show active" id="2026" role="tabpanel" aria-labelledby="2026-tab">
+              <div id="accordion2026">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 13th Oxford China Forum · 8 March 2026 · Saïd Business School</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Light Rising from the Earth</h4>
+							<p style="line-height:1.7rem;margin-top:10px">The theme comes from the Jin hexagram of the <i>Book of Changes</i>: light rising from the earth. Progress needs new light to look up to and firm ground to stand on. As emerging technologies reshape industry and the classroom, and geopolitical turbulence reaches everyday life, the forum brought together scholars, policy practitioners and young people from leading universities in China and the UK. More than 200 people attended.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Special Forum</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Light from the East</h4>
+							<p style="line-height:1.7rem;margin-top:10px">Keynote by Sir Vince Cable, former Leader of the Liberal Democrats and former UK Secretary of State for Business, followed by a conversation with Oxford economics lecturer Xiong Nianzu on the global rebalancing of power, UK–China relations and the realities of people’s livelihoods.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">AI: From Education to Industry</h4>
+							<p style="line-height:1.7rem;margin-top:10px">How artificial intelligence is changing both the classroom and the workplace.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Literature in the Age of AI</h4>
+							<p style="line-height:1.7rem;margin-top:10px">What writing, reading and authorship mean when machines can write.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Feminism and Popular Culture</h4>
+							<p style="line-height:1.7rem;margin-top:10px">How women’s experiences are represented and debated in today’s popular culture.</p>
+						</div>
+					</div>
+				</div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="2025" role="tabpanel" aria-labelledby="2025-tab">
+              <div id="accordion2025">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 12th Oxford China Forum · March 2025</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Convergence and Openness</h4>
+							<p style="line-height:1.7rem;margin-top:10px">Carrying forward the public-facing scholarship of the 11th forum, the 12th forum focused on interdisciplinary work and practical answers to real social needs, across six panels.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Chinese-Diaspora Literature and Film in English</h4>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Young People and “Time Anxiety”</h4>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">AI and the Labour Market</h4>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">The Global Economic Order under Emerging Technologies</h4>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Building Cities Together</h4>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Panel</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">AI Emotional Companionship in Otome Games</h4>
+						</div>
+					</div>
+				</div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="2024" role="tabpanel" aria-labelledby="2024-tab">
+              <div id="accordion2024">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 11th Oxford China Forum · March 2024</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">From the Small to the Significant</h4>
+							<p style="line-height:1.7rem;margin-top:10px">Seeing the large in the small. Grounded in social responsibility, the forum started from the concerns closest to people’s lives and brought together expertise from many fields in pursuit of rational thinking and humane care. On a larger scale than before, it held eight panels.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 4th LSE–Oxford China Forum · September 2024</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Setting Sail</h4>
+							<p style="line-height:1.7rem;margin-top:10px">With deglobalisation and protectionism on the rise, the forum turned from the individual, the focus of the 11th forum, to the organisations that people build together, looking for new opportunities in a changing era.</p>
+						</div>
+					</div>
+				</div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="2023" role="tabpanel" aria-labelledby="2023-tab">
+              <div id="accordion2023">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 10th Oxford China Forum · February 2023</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Adapting to Change</h4>
+							<p style="line-height:1.7rem;margin-top:10px">With international rivalry, mounting economic pressure and heated social debate, change and adaptation set the tone of the times. The forum looked at how social thought, the economy and entertainment are changing through six themes: AI art, film, feminism, education, business and urbanisation.</p>
+						</div>
+					</div>
+				</div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="2022" role="tabpanel" aria-labelledby="2022-tab">
+              <div id="accordion2022">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 9th Oxford China Forum · 18–21 March 2022 · Online</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Transcending Boundaries</h4>
+							<p style="line-height:1.7rem;margin-top:10px">Barriers between disciplines, industries, countries and generations limit how we perceive one another. Under the theme “Transcending Boundaries”, the forum held six panels and eight pilot events: Interdisciplinary Studies; Energy and Climate Change; The Country and the City; Overseas Chinese; Ageing Society; Sci-Fi and Technology; Virtual Idols; and Art in the New Media Age.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 3rd LSE–Oxford China Forum · September 2022</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">In Search, Above and Below</h4>
+							<p style="line-height:1.7rem;margin-top:10px">Volatile economic conditions, contested media credibility, the energy crisis and population ageing, seen from a global perspective.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Recordings</h5>
+							<div class="row" style="margin-top:12px"><div class="col-md-6 col-12"><div class="yt-box" data-yt="kPSVeJgY2XQ" role="button" tabindex="0" aria-label="Play: OCF 2022 — Day 1"><img src="https://i.ytimg.com/vi/kPSVeJgY2XQ/hqdefault.jpg" alt="OCF 2022 — Day 1" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">OCF 2022 — Day 1</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="1x5-HFpVA54" role="button" tabindex="0" aria-label="Play: OCF 2022 — Day 3 (Part 2)"><img src="https://i.ytimg.com/vi/1x5-HFpVA54/hqdefault.jpg" alt="OCF 2022 — Day 3 (Part 2)" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">OCF 2022 — Day 3 (Part 2)</h5></div></div>
+						</div>
+					</div>
+				</div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="2021" role="tabpanel" aria-labelledby="2021-tab">
               <div id="accordion">
                 <!--Start-->
                 <div class="card">
@@ -1795,7 +2021,7 @@
                   <div id="headingOne">
                     <div class="card-header his-3" style="display:flex !important">
                       <div class="his-text" style="margin:auto 0;width:100%">
-                        <video preload="auto" width="100%" height="100%" controls="controls">
+                        <video preload="metadata" width="100%" height="100%" controls="controls">
                           <source src="/assets/img/2021宣传片.webm" type="video/webm">
                         </video>
                       </div>
@@ -1832,7 +2058,7 @@
                             style="max-width:250px" />
                         </div>
                       </a>
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021潘基文开幕演讲.webm" type="video/webm">
                       </video>
                     </div>
@@ -1908,7 +2134,7 @@
                   </div>
                   <div id="2021_3" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021文化.webm" type="video/webm">
                       </video>
                     </div>
@@ -1957,7 +2183,7 @@
                   </div>
                   <div id="2021_4" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021内卷.webm" type="video/webm">
                       </video>
                     </div>
@@ -2006,7 +2232,7 @@
                   </div>
                   <div id="2021_5" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021饭圈.webm" type="video/webm">
                       </video>
                     </div>
@@ -2055,7 +2281,7 @@
                   </div>
                   <div id="2021_6" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021青国.webm" type="video/webm">
                       </video>
                     </div>
@@ -2104,7 +2330,7 @@
                   </div>
                   <div id="2021_7" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021科技.webm" type="video/webm">
                       </video>
                     </div>
@@ -2153,7 +2379,7 @@
                   </div>
                   <div id="2020_8" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
                     <div class="card-body">
-                      <video preload="auto" width="100%" height="100%" controls="controls">
+                      <video preload="metadata" width="100%" height="100%" controls="controls">
                         <source src="/assets/img/2021喜剧.webm" type="video/webm">
                       </video>
                     </div>
@@ -2165,6 +2391,23 @@
 
             <div class="tab-pane fade" id="2020" role="tabpanel" aria-labelledby="2020-tab">
               <div id="accordion">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>The 1st LSE–Oxford China Forum · September 2020 · Held in China</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">Turning Adversity into Opportunity</h4>
+							<p style="line-height:1.7rem;margin-top:10px">In partnership with the LSE China Forum, OCF held a forum in China for the first time. Guests included economists Guan Qingyou and Zhang Ming, film directors Xie Fei and Gao Xixi, Wang Jianer, Chairman of Shanghai Film Group, and Wang Zhonglei, CEO of Huayi Brothers.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Recordings</h5>
+							<div class="row" style="margin-top:12px"><div class="col-md-6 col-12"><div class="yt-box" data-yt="t1URTKw_450" role="button" tabindex="0" aria-label="Play: Learning from Chinese Philosophy with Prof. Bryan Van Norden"><img src="https://i.ytimg.com/vi/t1URTKw_450/hqdefault.jpg" alt="Learning from Chinese Philosophy with Prof. Bryan Van Norden" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Learning from Chinese Philosophy with Prof. Bryan Van Norden</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="M07cVer9HBQ" role="button" tabindex="0" aria-label="Play: Tales of Debt Trap with Prof. Sautman and Prof. Yan — Q&A"><img src="https://i.ytimg.com/vi/M07cVer9HBQ/hqdefault.jpg" alt="Tales of Debt Trap with Prof. Sautman and Prof. Yan — Q&A" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Tales of Debt Trap with Prof. Sautman and Prof. Yan — Q&A</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="laKJVX1Wnpk" role="button" tabindex="0" aria-label="Play: Panel Director Zishi"><img src="https://i.ytimg.com/vi/laKJVX1Wnpk/hqdefault.jpg" alt="Panel Director Zishi" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Panel Director Zishi</h5></div></div>
+						</div>
+					</div>
+				</div>
                 <!--Start-->
                 <div class="card">
                   <div id="a" class="collapsed" data-toggle="collapse" data-target="#2020_1" aria-expanded="false"
@@ -2689,6 +2932,14 @@
 
             <div class="tab-pane fade" id="2019" role="tabpanel" aria-labelledby="2019-tab">
               <div id="accordion2">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Recordings</h5>
+							<div class="row" style="margin-top:12px"><div class="col-md-6 col-12"><div class="yt-box" data-yt="Mzn-_8AxWJc" role="button" tabindex="0" aria-label="Play: International Relations Panel"><img src="https://i.ytimg.com/vi/Mzn-_8AxWJc/hqdefault.jpg" alt="International Relations Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">International Relations Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="gY1MPFBfB4Q" role="button" tabindex="0" aria-label="Play: Public Health Panel"><img src="https://i.ytimg.com/vi/gY1MPFBfB4Q/hqdefault.jpg" alt="Public Health Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Public Health Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="nt6MwNm2gg0" role="button" tabindex="0" aria-label="Play: Literature Panel"><img src="https://i.ytimg.com/vi/nt6MwNm2gg0/hqdefault.jpg" alt="Literature Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Literature Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="s0VUHjefoEk" role="button" tabindex="0" aria-label="Play: Technology Panel"><img src="https://i.ytimg.com/vi/s0VUHjefoEk/hqdefault.jpg" alt="Technology Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Technology Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="BAwlstlMcYQ" role="button" tabindex="0" aria-label="Play: Film Panel"><img src="https://i.ytimg.com/vi/BAwlstlMcYQ/hqdefault.jpg" alt="Film Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Film Panel</h5></div></div>
+						</div>
+					</div>
+				</div>
                 <!--Start-->
                 <div class="card">
                   <div id="a" class="collapsed" data-toggle="collapse" data-target="#2019_1" aria-expanded="false"
@@ -3176,6 +3427,14 @@
             </div>
             <div class="tab-pane fade" id="2018" role="tabpanel" aria-labelledby="2018-tab">
               <div id="accordion3">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Recordings</h5>
+							<div class="row" style="margin-top:12px"><div class="col-md-6 col-12"><div class="yt-box" data-yt="v_5ueO8YJdc" role="button" tabindex="0" aria-label="Play: Opening Ceremony and Keynote Speech"><img src="https://i.ytimg.com/vi/v_5ueO8YJdc/hqdefault.jpg" alt="Opening Ceremony and Keynote Speech" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Opening Ceremony and Keynote Speech</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="03DWA6O_WtE" role="button" tabindex="0" aria-label="Play: International Relations Panel"><img src="https://i.ytimg.com/vi/03DWA6O_WtE/hqdefault.jpg" alt="International Relations Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">International Relations Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="4e7A-g_j8xg" role="button" tabindex="0" aria-label="Play: Philosophy Panel"><img src="https://i.ytimg.com/vi/4e7A-g_j8xg/hqdefault.jpg" alt="Philosophy Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Philosophy Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="7bqrbR3jzv0" role="button" tabindex="0" aria-label="Play: Literature Panel"><img src="https://i.ytimg.com/vi/7bqrbR3jzv0/hqdefault.jpg" alt="Literature Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Literature Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="EzbiTSk9luY" role="button" tabindex="0" aria-label="Play: Rural China Panel"><img src="https://i.ytimg.com/vi/EzbiTSk9luY/hqdefault.jpg" alt="Rural China Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Rural China Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="ia9qaGFDa4k" role="button" tabindex="0" aria-label="Play: Art & Culture Panel"><img src="https://i.ytimg.com/vi/ia9qaGFDa4k/hqdefault.jpg" alt="Art & Culture Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Art & Culture Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="R5APBBdkOUg" role="button" tabindex="0" aria-label="Play: Entrepreneurship Panel"><img src="https://i.ytimg.com/vi/R5APBBdkOUg/hqdefault.jpg" alt="Entrepreneurship Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Entrepreneurship Panel</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="CMV-BgMNutc" role="button" tabindex="0" aria-label="Play: AI & Technology Panel"><img src="https://i.ytimg.com/vi/CMV-BgMNutc/hqdefault.jpg" alt="AI & Technology Panel" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">AI & Technology Panel</h5></div></div>
+						</div>
+					</div>
+				</div>
                 <!--Start-->
                 <div class="card">
                   <div id="headingOne" class="collapsed" data-toggle="collapse" data-target="#2018_1"
@@ -3616,7 +3875,34 @@
               </div>
             </div>
             <div class="tab-pane fade" id="2017" role="tabpanel" aria-labelledby="2017-tab">
-              <div id="accordion4"></div>
+              <div id="accordion4">
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>November 2013 · Magdalen College</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">The First Oxford China Forum</h4>
+							<p style="line-height:1.7rem;margin-top:10px">The Oxford China Forum was founded in 2013. Its first forum was held at Magdalen College, Oxford.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>October 2014 · Saïd Business School</h5>
+							<h4 style="font-size: 1.4375rem;color: #600807;">The Second Oxford China Forum</h4>
+							<p style="line-height:1.7rem;margin-top:10px">The forum moved to Saïd Business School. Guests included Sir Christopher Hum, former British Ambassador to China.</p>
+						</div>
+					</div>
+				</div>
+				<div class="card">
+					<div class="card-header his-3" style="display:block !important">
+						<div class="his-text" style="margin:auto 0;width:100%">
+							<h5>Recordings</h5>
+							<div class="row" style="margin-top:12px"><div class="col-md-6 col-12"><div class="yt-box" data-yt="ZKnSk6sTxlQ" role="button" tabindex="0" aria-label="Play: Is China Set to Lead the World in the 21st Century?"><img src="https://i.ytimg.com/vi/ZKnSk6sTxlQ/hqdefault.jpg" alt="Is China Set to Lead the World in the 21st Century?" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Is China Set to Lead the World in the 21st Century?</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="zc0ciG65Bxk" role="button" tabindex="0" aria-label="Play: China in the 21st Century"><img src="https://i.ytimg.com/vi/zc0ciG65Bxk/hqdefault.jpg" alt="China in the 21st Century" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">China in the 21st Century</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="cT0MPFoUPS4" role="button" tabindex="0" aria-label="Play: China's Economic Future"><img src="https://i.ytimg.com/vi/cT0MPFoUPS4/hqdefault.jpg" alt="China's Economic Future" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">China's Economic Future</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="SBdxeajNX7g" role="button" tabindex="0" aria-label="Play: China's Political Future"><img src="https://i.ytimg.com/vi/SBdxeajNX7g/hqdefault.jpg" alt="China's Political Future" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">China's Political Future</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="SC3aHKcb3rg" role="button" tabindex="0" aria-label="Play: Liam Byrne on Chinese Soft Power"><img src="https://i.ytimg.com/vi/SC3aHKcb3rg/hqdefault.jpg" alt="Liam Byrne on Chinese Soft Power" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Liam Byrne on Chinese Soft Power</h5></div><div class="col-md-6 col-12"><div class="yt-box" data-yt="weumGnuGA2o" role="button" tabindex="0" aria-label="Play: Jamil Anderlini on Sino-Japanese Conflict"><img src="https://i.ytimg.com/vi/weumGnuGA2o/hqdefault.jpg" alt="Jamil Anderlini on Sino-Japanese Conflict" loading="lazy" /><span class="yt-play"></span></div><h5 class="yt-title">Jamil Anderlini on Sino-Japanese Conflict</h5></div></div>
+						</div>
+					</div>
+				</div>
+				</div>
             </div>
           </div>
         </div>
@@ -3629,44 +3915,34 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-6 col-lg-6 col-sm-12 col-12 wow fadeInUp" data-wow-delay="0.2s">
-					<h3><img src="https://static.oxchina.org/images/logo-horizontal.png" alt=""
-							style="transform:translate(-15px,-10px); max-height: 80px" /></h3>
-					<p>Oxford China Forum (OCF) strike to provide an international platform that enhances the exchanges
-						of ideas
-						between China and the world. We believe that diverse and equal sharing can bring us closer to
-						each other,
-						strength construction and understanding, and eliminate confusion and prejudice.</p>
+					<h3><img src="/assets/img/ocf-logo-white.svg" alt="Oxford China Forum" style="max-height: 80px; margin-bottom: 10px" /></h3>
+					<p>Founded in 2013, the Oxford China Forum (OCF) is an officially registered and recognised student academic organisation at the University of Oxford. It has since grown into one of the largest and most academically rigorous China-focused forums in the United Kingdom. We aim to build an international platform that enhances the exchange of ideas between China and the world.</p>
 					<p><br /></p>
-					<a href="https://www.facebook.com/oxfordchinaforum/posts/1319077818242072" style="color:white"
-						class="btn btn-border wow fadeInUp" data-wow-delay=".6s">Join Us</a>
+					<a href="mailto:president@oxfordchinaforum.org" style="color:white" class="btn btn-border wow fadeInUp" data-wow-delay=".6s">Join Us</a>
 				</div>
 				<div class="col-md-4 col-lg-4 col-sm-6 col-6 wow fadeInUp" data-wow-delay="0.4s">
 					<h3>Contacts</h3>
 					<div class="widget">
 						<div class="newsletter-wrapper">
 							<ul style="color:white">
-								<li>Email: <br /><a href="mailto:president@oxchina.org">president@oxchina.org</a></li>
-								<li>Location: <br />The Oxford Union,Frewin Court <br />Oxford | OX1 3JB</li>
+								<li>Email: <br /><a href="mailto:president@oxfordchinaforum.org">president@oxfordchinaforum.org</a></li>
+								<li>Location: <br />University of Oxford<br />Oxford, United Kingdom</li>
 							</ul>
 						</div>
 					</div>
-					<!--/.widget-->
 					<div class="widget">
 						<h5 class="widget-title">Follow Us</h5>
 						<ul class="footer-social">
-							<li><a class="facebook" href="https://www.facebook.com/oxfordchinaforum"><i
-										class="lni-facebook-filled"></i></a></li>
-							<li><a class="twitter" href="https://twitter.com/oxchinaforum"><i
-										class="lni-twitter-filled"></i></a></li>
+							<li><a class="facebook" href="https://www.facebook.com/oxfordchinaforum" target="_blank" rel="noopener" aria-label="Facebook"><i class="lni-facebook-filled"></i></a></li>
+							<li><a class="instagram" href="https://www.instagram.com/oxfordchinaforumocf/" target="_blank" rel="noopener" aria-label="Instagram"><i class="lni-instagram-filled"></i></a></li>
+							<li><a class="youtube" href="https://www.youtube.com/@OxfordChinaForum/videos" target="_blank" rel="noopener" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-2px"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a></li>
+							<li><a class="podcast" href="https://www.xiaoyuzhoufm.com/podcast/6759f8d2bdb9877a97319747" target="_blank" rel="noopener" aria-label="Podcast"><i class="lni-mic"></i></a></li>
 						</ul>
 					</div>
 				</div>
 				<div class="col-md-2 col-lg-2 col-sm-4 col-6 wow fadeInUp" data-wow-delay="0.6s">
 					<h3>WeChat Official Account</h3>
-					<img style="margin-bottom:20px" src="//assets/img/qrcode.jpg" alt="" />
-					<p style="padding-right:0;width: 100px;">Website feedback：</p>
-					<p><a href="mailto:it@oxchina.org">it@oxchina.org</a>
-						<a href="mailto:jiaming.yu@jesus.ox.ac.uk">jiaming.yu@jesus.ox.ac.uk</a></p>
+					<p style="color:#fff">Search “OCF论坛” on WeChat<br />Assistant: Oxford_China_Forum</p>
 				</div>
 			</div>
 		</div>
@@ -3677,7 +3953,7 @@
 			<div class="row" style="padding-bottom: 0px;">
 				<div class="col-md-12">
 					<div class="site-info">
-						<p>Developed by 123, Modified by George.</p>
+						<p>© 2013–2026 Oxford China Forum</p>
 					</div>
 				</div>
 			</div>
@@ -3710,6 +3986,19 @@
   <script src="https://cdn.jsdelivr.net/npm/slicknav@1.0.8/dist/jquery.slicknav.min.js" integrity="sha256-bxQv21IuvV/JNkAStWgwWa/4wITqwOlH5qdBxBeloGQ=" crossorigin="anonymous"></script>
   <script src="/assets/js/nivo-lightbox.js"></script>
   <script src="/assets/js/main.js"></script>
+<script>
+	document.addEventListener('click', function (e) {
+		var b = e.target.closest('.yt-box');
+		if (!b || b.querySelector('iframe')) return;
+		var f = document.createElement('iframe');
+		f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
+		f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+		f.allowFullscreen = true;
+		f.title = b.getAttribute('aria-label');
+		b.innerHTML = '';
+		b.appendChild(f);
+	});
+</script>
 </body>
 
 </html>

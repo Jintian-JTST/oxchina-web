@@ -170,3 +170,11 @@ h3 {
 		padding: 2rem;
 	}
 }
+/* keep the top nav on one line on phones */
+@media (max-width: 575px) {
+	.navbar-expand-lg .navbar-nav .nav-link {
+		padding: 0 5px;
+		font-size: 12px;
+		white-space: nowrap;
+	}
+}

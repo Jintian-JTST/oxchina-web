@@ -132,7 +132,7 @@
                 href = link.attr('href'),
                 video = href.match(/(youtube|youtube-nocookie|youtu|vimeo)\.(com|be)\/(watch\?v=([\w-]+)|([\w-]+))/);
 
-            if(href.match(/\.(jpeg|jpg|gif|png)$/i) !== null){
+            if(href.match(/\.(jpeg|jpg|gif|png|webp)$/i) !== null){
 				return true;
 			}
 			// Video (Youtube/Vimeo)
@@ -168,7 +168,7 @@
             }
 
             // Image
-            if(href.match(/\.(jpeg|jpg|gif|png)$/i) !== null){
+            if(href.match(/\.(jpeg|jpg|gif|png|webp)$/i) !== null){
                 var img = $('<img>', { src: href, 'class': 'nivo-lightbox-image-display' });
                 img.one('load', function() {
 					var wrap = $('<div class="nivo-lightbox-image" />');
@@ -187,10 +187,10 @@
 						});
 					});
 				}).each(function() {
-					if(this.complete) $(this).load();
+					if(this.complete) $(this).trigger('load');
 				});
 
-				img.error(function() {
+				img.on('error', function() {
 					var wrap = $('<div class="nivo-lightbox-error"><p>'+ $this.options.errorMessage +'</p></div>');
                     content.html(wrap).removeClass('nivo-lightbox-loading');
 				});
@@ -227,7 +227,7 @@
                         scrolling: 'auto'
                     });
                     content.html(iframeVideo);
-                    iframeVideo.load(function(){ content.removeClass('nivo-lightbox-loading'); });
+                    iframeVideo.on('load', function(){ content.removeClass('nivo-lightbox-loading'); });
                 }
             }
             // AJAX
@@ -304,7 +304,7 @@
                     scrolling: 'auto'
                 });
                 content.html(iframe);
-                iframe.load(function(){ content.removeClass('nivo-lightbox-loading'); });
+                iframe.on('load', function(){ content.removeClass('nivo-lightbox-loading'); });
             } else {
 				return false;
 			}

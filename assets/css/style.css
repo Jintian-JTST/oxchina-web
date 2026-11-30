@@ -443,3 +443,6 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 .ppl-more .ppl-img{display:block;background:#faf8f7;box-shadow:none}
 .ppl-more .ppl-dots{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);font-family:var(--ocf-serif);font-size:clamp(34px,5vw,60px);letter-spacing:.12em;color:var(--ocf-red);line-height:1;text-align:center}
 .ppl-more h3{color:#777;font-weight:500}
+
+/* v8: registration note */
+.ocf-cta-note{text-align:center;font-size:14px;letter-spacing:.04em;color:#777;margin:14px 0 0}

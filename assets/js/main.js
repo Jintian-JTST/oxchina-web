@@ -86,4 +86,22 @@
 	);
 });      
 
+
+  /* v3: swipe and photo counter for carousels */
+  $(function () {
+    $('.carousel').each(function () {
+      var $c = $(this), x0 = null, y0 = null;
+      this.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      this.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) $c.carousel(dx < 0 ? 'next' : 'prev');
+        x0 = null;
+      }, { passive: true });
+    });
+    $('.his-car').each(function () {
+      var $c = $(this), n = $c.find('.carousel-item').length, $t = $c.find('.his-count');
+      $c.on('slid.bs.carousel', function () { $t.text(($c.find('.carousel-item.active').index() + 1) + ' / ' + n); });
+    });
+  });
 }(jQuery));

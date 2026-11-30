@@ -252,3 +252,39 @@ a.ppl-card:hover .ppl-img{box-shadow:0 12px 26px rgba(96,8,7,.15);transform:tran
 .popup--ppl .popup__photo{background:#fff;display:flex;align-items:flex-end;justify-content:center;width:42%}
 .popup--ppl .popup__photo img{width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center bottom}
 @media (max-width:768px){.popup--ppl .popup__photo{display:none}}
+
+/* ===== v3: history photo carousels and guest cards ===== */
+.his-car{position:relative;margin:20px 0 8px;background:#efebe8;overflow:hidden}
+.his-car .carousel-item a{display:block;position:relative;padding-bottom:62.5%}
+.his-car .carousel-item img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.his-car .carousel-item img.fit-contain{object-fit:contain}
+.his-car .carousel-control-prev,.his-car .carousel-control-next{width:48px;opacity:.9}
+.his-car .carousel-control-prev-icon,.his-car .carousel-control-next-icon{width:38px;height:38px;border-radius:50%;background-color:rgba(0,0,0,.45);background-size:55% 55%}
+.his-car .his-count{position:absolute;right:12px;bottom:10px;z-index:5;background:rgba(0,0,0,.55);color:#fff;font-size:12px;line-height:1;padding:5px 11px;border-radius:12px;letter-spacing:.5px}
+.his-single{margin:20px 0 8px}
+.his-single a{display:block}
+.his-single img{width:100%;height:auto;display:block}
+.his-guests-h{font-size:.95rem;color:#600807;letter-spacing:.5px;margin:26px 0 14px;padding-bottom:6px;border-bottom:1px solid #e8e1de;font-weight:600}
+.his-guests{margin-top:4px}
+.his-guests .ppl{width:20%;margin-bottom:22px}
+.his-guests .ppl-card h3{font-size:.92rem}
+.his-guests .ppl-card p{font-size:12px}
+.his-guests .ppl-t .ppl-card{min-height:0;padding:9px 6px 8px}
+@media (max-width:991px){.his-guests .ppl{width:25%}}
+@media (max-width:575px){.his-guests .ppl{width:50%}.his-car .carousel-control-prev,.his-car .carousel-control-next{width:36px}.his-car .carousel-control-prev-icon,.his-car .carousel-control-next-icon{width:30px;height:30px}}
+.team-h{text-align:left;font-size:1.05rem;margin:34px 0 18px}
+.ppl-grid-5 .ppl{width:20%}
+@media (max-width:991px){.ppl-grid-5 .ppl{width:33.3333%}}
+@media (max-width:575px){.ppl-grid-5 .ppl{width:50%}}
+
+/* ===== v3: history page on phones ===== */
+@media (max-width:767px){
+ .schedule-area .schedule-tab-title,.schedule-area .schedule-tab-content{flex:0 0 100%;max-width:100%;width:100%}
+ .schedule .schedule-tab-title{margin-bottom:18px}
+ .schedule .schedule-tab-title .table-responsive{overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .schedule .schedule-tab-title .nav-tabs{display:flex;flex-wrap:nowrap;border-bottom:1px solid #e5e5e5}
+ .schedule .schedule-tab-title .nav-tabs .nav-item{flex:0 0 auto}
+ .schedule .schedule-tab-title .nav-tabs .nav-link{width:auto;padding:10px 16px;white-space:nowrap;border-bottom:0}
+ .schedule .schedule-tab-title .item-text h5{display:none}
+ .schedule .schedule-tab-content .card-header{padding:14px}
+}

@@ -55,25 +55,42 @@
     if (document.readyState === 'complete') init(); else window.addEventListener('load', init);
   }
 
-  /* ---- red end screen: glide in, resist on the way back ---- */
-  var end = document.getElementById('ocf-end');
-  if (end && !reduce && window.matchMedia('(pointer:fine)').matches) {
+  /* ---- red end screens (two full pages): red navbar, glide in, resist on the way back ---- */
+  var s1 = document.getElementById('ocf-end'), s2 = document.getElementById('ocf-end2');
+  var nav = document.querySelector('.scrolling-navbar');
+  if (s1 && nav) {
+    var secs = s2 ? [s1, s2] : [s1];
+    var paintNav = function () {
+      var nb = nav.offsetHeight || 58, on = false;
+      for (var i = 0; i < secs.length; i++) { var r = secs[i].getBoundingClientRect(); if (r.top <= nb * 0.5 && r.bottom > nb * 0.5) on = true; }
+      nav.classList.toggle('on-red', on);
+    };
+    window.addEventListener('scroll', paintNav, { passive: true });
+    window.addEventListener('resize', paintNav);
+    paintNav();
+  }
+  if (s1 && !reduce && window.matchMedia('(pointer:fine)').matches) {
+    var secs2 = s2 ? [s1, s2] : [s1];
     var lock = 0, acc = 0, lastWheel = 0;
+    var glide = function (y, now) { lock = now + 850; window.scrollBy({ top: y, behavior: 'smooth' }); };
     window.addEventListener('wheel', function (e) {
       if (e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-      var now = Date.now(), top = end.getBoundingClientRect().top, vh = window.innerHeight;
+      var now = Date.now(), vh = window.innerHeight, i, top;
       if (now < lock) { e.preventDefault(); return; }
-      if (e.deltaY > 0 && top > 6 && top < vh * 0.85) {
-        e.preventDefault(); lock = now + 850;
-        window.scrollBy({ top: top, behavior: 'smooth' });
-        return;
-      }
-      var atEnd = Math.abs(top) <= 6 || (top <= 6 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4);
-      if (e.deltaY < 0 && atEnd) {
+      var cur = -1;
+      for (i = 0; i < secs2.length; i++) if (Math.abs(secs2[i].getBoundingClientRect().top) <= 6) cur = i;
+      if (e.deltaY > 0) {
+        if (cur >= 0 && cur + 1 < secs2.length) { e.preventDefault(); glide(secs2[cur + 1].getBoundingClientRect().top, now); return; }
+        for (i = 0; i < secs2.length; i++) {
+          top = secs2[i].getBoundingClientRect().top;
+          if (top > 6 && top < vh * 0.85) { e.preventDefault(); glide(top, now); return; }
+        }
+      } else if (e.deltaY < 0 && cur >= 0) {
         if (now - lastWheel > 380) acc = 0;
         lastWheel = now; acc += -e.deltaY;
         if (acc < 240) { e.preventDefault(); return; }
         acc = 0;
+        if (cur > 0) { e.preventDefault(); glide(secs2[cur - 1].getBoundingClientRect().top, now); }
       }
     }, { passive: false });
   }

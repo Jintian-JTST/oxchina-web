@@ -382,3 +382,41 @@ html[lang^="en"]{--ocf-serif:"Times New Roman",Times,"Liberation Serif","Songti 
 .ocf-end .footer-area{background:transparent !important;border-top:1px solid rgba(255,255,255,.22);flex:0 0 auto}
 .ocf-end #copyright{background:rgba(0,0,0,.2) !important;flex:0 0 auto}
 @media (pointer:coarse){html{scroll-snap-type:y proximity}.ocf-end{scroll-snap-align:start}}
+
+/* ===== v6 (round 3) ===== */
+/* section titles: two thin lines as wide as the title text */
+.section-title,.ocf-home .section-title{display:table;max-width:100%;margin:0 auto 15px;padding-bottom:22px;position:relative}
+.section-title:before,.ocf-home .section-title:before,.section-title.Sponsors:before{display:block !important;content:"";position:absolute;left:0 !important;margin-left:0 !important;width:100% !important;height:1px;bottom:8px;background:var(--ocf-red)}
+.section-title:after,.ocf-home .section-title:after,.section-title.Sponsors:after{display:block !important;content:"";position:absolute;left:0 !important;margin-left:0 !important;width:100% !important;height:1px;bottom:2px;background:var(--ocf-red)}
+.ocf-grp h3{display:table;max-width:100%;margin:0 auto 22px;padding-bottom:16px}
+.ocf-grp h3:before,.ocf-grp h3:after{content:"";display:block;position:absolute;left:0;width:100%;height:1px;margin:0;background:var(--ocf-red)}
+.ocf-grp h3:before{bottom:8px}
+.ocf-grp h3:after{bottom:2px}
+/* navbar: white by default on inner pages, smooth state changes */
+.scrolling-navbar{transition:background-color .45s ease,box-shadow .45s ease,min-height .45s ease !important}
+.scrolling-navbar .navbar-brand{padding:9px 0}
+#logo{display:block !important;opacity:1;transition:opacity .45s ease,filter .45s ease}
+.ocf-home .scrolling-navbar:not(.top-nav-collapse):not(.on-red) #logo{opacity:0;pointer-events:none}
+html body:not(.ocf-home) .scrolling-navbar.navbar-expand-lg.fixed-top{background:#fff !important;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+html body .scrolling-navbar.navbar-expand-lg.fixed-top.on-red{background:var(--ocf-red) !important;box-shadow:none !important}
+html body .scrolling-navbar.on-red .navbar-nav .nav-link,html body .scrolling-navbar.on-red .navbar-nav li.active a.nav-link,html body .scrolling-navbar.on-red .navbar-nav .nav-link:hover{color:#fff !important;text-shadow:none !important;transition:color .45s ease}
+html body .scrolling-navbar.on-red #logo{opacity:1;filter:brightness(0) invert(1)}
+html body .scrolling-navbar.on-red .navbar-toggler-icon{filter:invert(1)}
+.scrolling-navbar .navbar-nav .nav-link{transition:color .45s ease}
+/* popup photo: top aligned, fills the column */
+.popup--ppl .popup__photo{align-items:flex-start;justify-content:center;background:#fff}
+.popup--ppl .popup__photo img{width:100%;height:100%;max-height:none;object-fit:cover;object-position:center top}
+/* OCF 2027: register button and the Zuo Zhuan line */
+.ocf-cta{margin:36px 0 0}
+.ocf-quote{max-width:760px;margin:84px auto 40px;padding:0;border:0;text-align:center}
+.ocf-quote p{font-family:var(--ocf-serif);font-size:clamp(19px,2.1vw,25px);line-height:1.8;color:var(--ocf-ink);margin:0 0 12px;letter-spacing:.02em}
+.ocf-quote cite{display:block;font-style:normal;font-size:14px;letter-spacing:.12em;color:var(--ocf-red)}
+/* end screens: two full pages */
+.ocf-end{min-height:100vh}
+.ocf-end-hero{min-height:100vh;flex:1 0 100vh;padding-top:80px}
+.ocf-end-hero h2{margin-bottom:40px}
+.ocf-end-hero h2 span{display:block;font-size:.6em;font-weight:500;letter-spacing:.1em;margin-top:.45em;color:rgba(255,255,255,.9)}
+.ocf-end-hero p{margin-top:-8px}
+.ocf-end-foot{justify-content:center}
+.ocf-end-foot .footer-area{margin:auto 0;border-top:0;padding-top:80px !important}
+@media (pointer:coarse){.ocf-end,.ocf-end-foot{scroll-snap-align:start}}

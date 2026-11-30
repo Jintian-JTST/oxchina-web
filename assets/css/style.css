@@ -178,3 +178,56 @@ h3 {
 		white-space: nowrap;
 	}
 }
+
+/* ===== v3: refined home page ===== */
+:root{--ocf-red:#600807;--ocf-ink:#1d1d1f;--ocf-serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong","SimSun",Georgia,"Times New Roman",serif}
+/* nav: plain white bar, no drop-in animation */
+.top-nav-collapse{-webkit-animation:none !important;animation:none !important;background:#fff !important;box-shadow:0 1px 0 rgba(0,0,0,.08) !important}
+#logo{height:40px;width:auto;max-width:none}
+.top-nav-collapse .navbar-brand{padding:9px 0}
+/* hero carousel */
+#main-slide .carousel-item{height:clamp(380px,78vh,780px)}
+@media (min-width:1400px){#main-slide .carousel-item{height:clamp(380px,78vh,820px)}}
+@media (max-width:767px){#main-slide .carousel-item{height:clamp(340px,60vh,500px)}}
+#main-slide .carousel-item img{height:100%;width:100%;object-fit:cover;object-position:center 45%}
+#main-slide .carousel-inner .carousel-item::after{background:linear-gradient(180deg,rgba(0,0,0,.38) 0,rgba(0,0,0,0) 24%,rgba(0,0,0,0) 42%,rgba(20,0,0,.66) 100%)}
+#main-slide .carousel-caption{top:auto !important;bottom:12% !important;left:7% !important;right:7% !important;text-align:left}
+#main-slide .carousel-item .carousel-caption .heading{font-family:var(--ocf-serif);font-weight:600;font-size:clamp(22px,3.3vw,46px) !important;text-transform:none;letter-spacing:.02em;-webkit-text-stroke:0 !important;text-shadow:0 2px 14px rgba(0,0,0,.5);margin:0 0 10px;line-height:1.3}
+#main-slide .carousel-item .carousel-caption p{font-family:inherit;font-size:clamp(13px,1.45vw,19px) !important;letter-spacing:.05em;margin:0;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+/* about */
+.ocf-about{background:#fff;padding:96px 0 40px}
+.ocf-eyebrow{display:block;text-align:center;font-size:13px;letter-spacing:.34em;color:var(--ocf-red);margin-bottom:20px}
+.ocf-lead{font-family:var(--ocf-serif);font-weight:600;font-size:clamp(25px,3.1vw,40px);line-height:1.4;color:var(--ocf-ink);max-width:880px;margin:0 auto 58px;text-align:center}
+.ocf-dl dt{font-size:12px;letter-spacing:.3em;color:var(--ocf-red);margin:0 0 8px;font-weight:700}
+.ocf-dl dd{font-size:16px;line-height:1.95;color:#333;margin:0 0 28px}
+.ocf-photo{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.ocf-stats{border-top:1px solid #e6dcd9;margin-top:60px;padding:40px 0 10px;text-align:center}
+.ocf-stats strong{display:block;font-family:var(--ocf-serif);font-size:clamp(34px,4.6vw,58px);font-weight:600;color:var(--ocf-red);line-height:1.1}
+.ocf-stats span{display:block;font-size:13px;letter-spacing:.18em;color:#666;margin-top:8px}
+/* OCF 2027 */
+.ocf-2027{background:#fff;padding:70px 0 60px}
+.ocf-banner{width:100%;display:block;margin:34px 0 26px;box-shadow:0 0 0 1px #eadad7}
+.ocf-meta{text-align:center;font-family:var(--ocf-serif);font-size:clamp(17px,2vw,22px);letter-spacing:.08em;color:var(--ocf-red);margin-bottom:24px}
+.ocf-intro,.ocf-closing{max-width:860px;margin:0 auto 44px;font-size:17px;line-height:2;color:#333}
+.ocf-closing{margin:34px auto 0}
+.ocf-pillar{border-top:3px solid var(--ocf-red);padding:20px 2px 6px;height:100%}
+.ocf-pillar h4{font-family:var(--ocf-serif);font-size:25px;font-weight:600;color:var(--ocf-ink);margin:0 0 4px}
+.ocf-pillar .sub{font-size:12px;letter-spacing:.16em;color:var(--ocf-red);margin-bottom:12px}
+.ocf-pillar p{font-size:15px;line-height:1.85;color:#444;margin:0}
+.ocf-note{font-size:12px;color:#888;text-align:center;margin:26px 0 0}
+#sections .ocf-note{margin-top:14px}
+/* partners */
+.ocf-partners{background:#fff;padding:70px 0 40px}
+.ocf-grp{margin-bottom:46px}
+.ocf-grp h3{font-family:var(--ocf-serif);font-size:23px;font-weight:600;color:var(--ocf-ink);text-align:center;margin:0 0 22px;position:relative}
+.ocf-grp h3:after{content:"";display:block;width:36px;height:2px;background:var(--ocf-red);margin:12px auto 0}
+.ocf-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px}
+.ocf-logos .ocf-logo{width:150px;height:84px;display:flex;align-items:center;justify-content:center}
+.ocf-logos .ocf-logo.wide{width:230px}
+.ocf-logos img{max-width:100%;max-height:100%;object-fit:contain}
+@media (max-width:575px){.ocf-logos{gap:10px 12px}.ocf-logos .ocf-logo{width:44%;height:70px}.ocf-logos .ocf-logo.wide{width:80%}}
+/* transparent nav over the hero photo */
+.ocf-home .scrolling-navbar:not(.top-nav-collapse) .navbar-nav .nav-link{color:#fff !important;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.ocf-home .scrolling-navbar:not(.top-nav-collapse) .navbar-nav li.active a.nav-link,.ocf-home .scrolling-navbar:not(.top-nav-collapse) .navbar-nav .nav-link:hover{color:#fff !important}
+.ocf-home .scrolling-navbar:not(.top-nav-collapse) .navbar-toggler-icon{filter:invert(1)}
+@media (max-width:991px){.navbar-header .navbar-brand{margin-left:12px}}

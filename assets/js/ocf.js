@@ -1,13 +1,14 @@
-/* OCF site behaviours: speakers marquee (auto + drag/swipe) and the red end screen with a damped scroll. */
+/* OCF site behaviours: speakers marquee, white nav logo on red, scroll reveal (home), red end screens with a damped scroll. */
 (function () {
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var HOME = document.body.classList.contains('ocf-home');
 
-  /* ---- speakers marquee ---- */
+  /* ---- speakers marquee: always rotating (auto + drag/swipe) ---- */
   var m = document.querySelector('.ocf-marq');
   if (m) {
     var set = m.querySelector('.ocf-marq-set');
-    var pos = 0, last = 0, hover = false, down = false, dragged = false, startX = 0, startL = 0, resume = 0, internal = false;
+    var pos = 0, last = 0, down = false, dragged = false, startX = 0, startL = 0, resume = 0, internal = false;
     var SPEED = 0.034; // px per ms
     var setW = function () { return set.getBoundingClientRect().width; };
     var wrap = function () {
@@ -21,10 +22,6 @@
       if (Math.abs(m.scrollLeft - pos) > 1.5) { pos = m.scrollLeft; resume = performance.now() + 1800; }
       wrap();
     }, { passive: true });
-    m.addEventListener('mouseenter', function () { hover = true; });
-    m.addEventListener('mouseleave', function () { hover = false; });
-    m.addEventListener('focusin', function () { hover = true; });
-    m.addEventListener('focusout', function () { hover = false; });
     m.addEventListener('touchstart', function () { resume = performance.now() + 3000; }, { passive: true });
     m.addEventListener('pointerdown', function (e) {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
@@ -46,7 +43,7 @@
     }, true);
     var tick = function (t) {
       var dt = Math.min(64, t - (last || t)); last = t;
-      if (!reduce && !hover && !down && t > resume && !document.hidden && location.hash.indexOf('#s-') !== 0) {
+      if (!reduce && !down && t > resume && !document.hidden && location.hash.indexOf('#s-') !== 0) {
         pos += SPEED * dt; internal = true; m.scrollLeft = pos; wrap();
       }
       requestAnimationFrame(tick);
@@ -55,7 +52,39 @@
     if (document.readyState === 'complete') init(); else window.addEventListener('load', init);
   }
 
-  /* ---- red end screens (two full pages): red navbar, glide in, resist on the way back ---- */
+  /* ---- navbar logo: white-on-red version cross-fades in over the red screens ---- */
+  var brand = document.querySelector('.scrolling-navbar .navbar-brand');
+  if (brand && !brand.querySelector('.logo-w')) {
+    var lw = document.createElement('img');
+    lw.className = 'logo-w'; lw.src = '/assets/img/ocf-mark-white.png'; lw.alt = ''; lw.setAttribute('aria-hidden', 'true');
+    brand.appendChild(lw);
+  }
+
+  /* ---- home: sections float up as they scroll into view (guests strip excluded) ---- */
+  if (HOME && !reduce && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target; io.unobserve(el);
+        el.classList.add('rv-in');
+        setTimeout(function () { el.classList.remove('rv', 'rv-in'); el.style.removeProperty('--rvd'); }, 1700);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    var add = function (sel, step) {
+      var els = [].slice.call(document.querySelectorAll(sel)).filter(function (el) { return !el.closest('.wow, #team, .ocf-marq'); });
+      els.forEach(function (el, i) {
+        el.classList.add('rv'); el.style.setProperty('--rvd', ((step || 0) * i).toFixed(2) + 's'); io.observe(el);
+      });
+    };
+    add('.ocf-about .ocf-eyebrow, .ocf-about .ocf-lead');
+    add('.ocf-about .row.align-items-center > div', 0.14);
+    add('.ocf-stats > div', 0.16);
+    add('#ocf .section-title-header, #ocf .ocf-theme-logo, #ocf .ocf-meta, #ocf .ocf-cta, #ocf .ocf-quote');
+    add('#ocf .row > div', 0.12);
+    add('.ocf-partners .ocf-grp', 0.1);
+  }
+
+  /* ---- red end screens (two full pages): red navbar, damped scrolling ---- */
   var s1 = document.getElementById('ocf-end'), s2 = document.getElementById('ocf-end2');
   var nav = document.querySelector('.scrolling-navbar');
   if (s1 && nav) {
@@ -70,27 +99,55 @@
     paintNav();
   }
   if (s1 && !reduce && window.matchMedia('(pointer:fine)').matches) {
-    var secs2 = s2 ? [s1, s2] : [s1];
-    var lock = 0, acc = 0, lastWheel = 0;
-    var glide = function (y, now) { lock = now + 850; window.scrollBy({ top: y, behavior: 'smooth' }); };
+    var list = s2 ? [s1, s2] : [s1];
+    var GAP = 140;            // ms of silence that ends a wheel gesture (inertia events arrive ~16ms apart)
+    var HILL = 280;           // wheel travel needed to push through the bottom of the page into the red screen
+    var lockUntil = 0, settling = false, lastWheel = 0;
+    var upAcc = 0, upT = 0, hillAcc = 0, hillT = 0, hillReady = false;
+    var glide = function (y, now) { lockUntil = now + 820; settling = true; hillReady = false; hillAcc = 0; window.scrollBy({ top: y, behavior: 'smooth' }); };
     window.addEventListener('wheel', function (e) {
       if (e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-      var now = Date.now(), vh = window.innerHeight, i, top;
-      if (now < lock) { e.preventDefault(); return; }
+      var now = Date.now(), vh = window.innerHeight, i, top, dy = e.deltaY;
+      var gap = now - lastWheel; lastWheel = now;
+      if (now < lockUntil) { e.preventDefault(); return; }
+      if (settling) {                       // swallow the tail of the previous gesture; a pause starts a new one
+        if (gap > GAP) settling = false; else { e.preventDefault(); return; }
+      }
       var cur = -1;
-      for (i = 0; i < secs2.length; i++) if (Math.abs(secs2[i].getBoundingClientRect().top) <= 6) cur = i;
-      if (e.deltaY > 0) {
-        if (cur >= 0 && cur + 1 < secs2.length) { e.preventDefault(); glide(secs2[cur + 1].getBoundingClientRect().top, now); return; }
-        for (i = 0; i < secs2.length; i++) {
-          top = secs2[i].getBoundingClientRect().top;
-          if (top > 6 && top < vh * 0.85) { e.preventDefault(); glide(top, now); return; }
+      for (i = 0; i < list.length; i++) if (Math.abs(list[i].getBoundingClientRect().top) <= 6) cur = i;
+      var t1 = s1.getBoundingClientRect().top;
+      if (dy > 0) {
+        if (cur >= 0) {
+          if (cur + 1 < list.length) { e.preventDefault(); glide(list[cur + 1].getBoundingClientRect().top, now); }
+          return;
         }
-      } else if (e.deltaY < 0 && cur >= 0) {
-        if (now - lastWheel > 380) acc = 0;
-        lastWheel = now; acc += -e.deltaY;
-        if (acc < 240) { e.preventDefault(); return; }
-        acc = 0;
-        if (cur > 0) { e.preventDefault(); glide(secs2[cur - 1].getBoundingClientRect().top, now); }
+        if (HOME) {
+          for (i = 0; i < list.length; i++) {
+            top = list[i].getBoundingClientRect().top;
+            if (top > 6 && top < vh * 0.85) { e.preventDefault(); glide(top, now); return; }
+          }
+          return;
+        }
+        /* inner pages: a hill at the bottom of the page content */
+        if (t1 > vh + 1 && t1 - dy <= vh) {           // would run past the bottom: stop exactly on the hill
+          e.preventDefault(); window.scrollBy(0, t1 - vh); hillReady = false; hillAcc = 0; return;
+        }
+        if (t1 > 1 && t1 <= vh + 1) {
+          e.preventDefault();
+          if (!hillReady) { if (gap > GAP) hillReady = true; else return; }
+          if (now - hillT > 380) hillAcc = 0;
+          hillT = now; hillAcc += dy;
+          if (hillAcc >= HILL) { hillAcc = 0; glide(t1, now); }
+          return;
+        }
+      } else if (dy < 0) {
+        if (cur >= 0) {
+          if (now - upT > 380) upAcc = 0;
+          upT = now; upAcc += -dy;
+          if (upAcc < 240) { e.preventDefault(); return; }
+          upAcc = 0;
+          if (cur > 0) { e.preventDefault(); glide(list[cur - 1].getBoundingClientRect().top, now); }
+        } else { hillReady = false; hillAcc = 0; }
       }
     }, { passive: false });
   }

@@ -302,7 +302,6 @@ html[lang^="en"]{--ocf-serif:Georgia,"Times New Roman","Songti SC","Noto Serif S
 /* speakers marquee */
 .ocf-marq{overflow:hidden;position:relative;margin:30px 0 36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .ocf-marq-track{display:flex;width:max-content;animation:ocf-marq 80s linear infinite}
-.ocf-marq:hover .ocf-marq-track,.ocf-marq:focus-within .ocf-marq-track{animation-play-state:paused}
 .ocf-marq .ppl{flex:0 0 196px;width:196px;padding:0 10px;margin:0}
 .ocf-marq .ppl-card h3{font-size:1rem}
 .ocf-marq .ppl-card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -400,7 +399,6 @@ html[lang^="en"]{--ocf-serif:"Times New Roman",Times,"Liberation Serif","Songti 
 html body:not(.ocf-home) .scrolling-navbar.navbar-expand-lg.fixed-top{background:#fff !important;box-shadow:0 1px 0 rgba(0,0,0,.08)}
 html body .scrolling-navbar.navbar-expand-lg.fixed-top.on-red{background:var(--ocf-red) !important;box-shadow:none !important}
 html body .scrolling-navbar.on-red .navbar-nav .nav-link,html body .scrolling-navbar.on-red .navbar-nav li.active a.nav-link,html body .scrolling-navbar.on-red .navbar-nav .nav-link:hover{color:#fff !important;text-shadow:none !important;transition:color .45s ease}
-html body .scrolling-navbar.on-red #logo{opacity:1;filter:brightness(0) invert(1)}
 html body .scrolling-navbar.on-red .navbar-toggler-icon{filter:invert(1)}
 .scrolling-navbar .navbar-nav .nav-link{transition:color .45s ease}
 /* popup photo: top aligned, fills the column */
@@ -420,3 +418,28 @@ html body .scrolling-navbar.on-red .navbar-toggler-icon{filter:invert(1)}
 .ocf-end-foot{justify-content:center}
 .ocf-end-foot .footer-area{margin:auto 0;border-top:0;padding-top:80px !important}
 @media (pointer:coarse){.ocf-end,.ocf-end-foot{scroll-snap-align:start}}
+
+/* ===== v7 (round 4) ===== */
+/* section titles: a single thin line as wide as the title text */
+.section-title:after,.ocf-home .section-title:after,.section-title.Sponsors:after,.ocf-grp h3:after{display:none !important;content:none !important}
+.section-title,.ocf-home .section-title{padding-bottom:14px}
+.section-title:before,.ocf-home .section-title:before,.section-title.Sponsors:before{bottom:2px}
+.ocf-grp h3{padding-bottom:10px}
+.ocf-grp h3:before{bottom:2px}
+/* navbar logo: red mark normally, white-on-red mark over the red screens */
+.scrolling-navbar .navbar-brand{position:relative}
+.logo-w{position:absolute;left:auto;top:9px;height:40px;width:auto;max-width:none;opacity:0;pointer-events:none;transition:opacity .45s ease}
+html body .scrolling-navbar.on-red #logo{opacity:0;filter:none}
+html body .scrolling-navbar.on-red .logo-w{opacity:1}
+/* OCF 2027 quote: source flush right, same gap above and below */
+.ocf-quote{max-width:760px;margin:84px auto 84px}
+.ocf-quote cite{text-align:right;margin-top:6px}
+/* scroll reveal (home) */
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rvd,0s)}
+.rv.rv-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+/* speakers: closing ellipsis tile */
+.ppl-more .ppl-card{cursor:default}
+.ppl-more .ppl-img{display:block;background:#faf8f7;box-shadow:none}
+.ppl-more .ppl-dots{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);font-family:var(--ocf-serif);font-size:clamp(34px,5vw,60px);letter-spacing:.12em;color:var(--ocf-red);line-height:1;text-align:center}
+.ppl-more h3{color:#777;font-weight:500}

@@ -458,3 +458,5 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 .popup-inner{bottom:auto !important;right:auto !important;transform:translateY(18px) scale(.97) !important;opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .28s ease !important;cursor:auto}
 .popup:target .popup-inner{transform:none !important;opacity:1}
 .popup__close{display:none !important}
+
+.ppl-invite{font-family:var(--ocf-serif,Georgia,serif);font-style:italic;color:#600807;font-size:1.1rem;letter-spacing:.03em;margin:10px 0 0}

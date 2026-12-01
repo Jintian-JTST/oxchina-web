@@ -460,3 +460,8 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 .popup__close{display:none !important}
 
 .ppl-invite{font-family:var(--ocf-serif,Georgia,serif);font-style:italic;color:#600807;font-size:1.1rem;letter-spacing:.03em;margin:10px 0 0}
+
+/* sub pages (history, speakers, team): white page, no hairline under the white navbar, same title spacing as history */
+body.ocf-sub,body.ocf-sub #schedules{background:#fff !important}
+html body.ocf-sub .scrolling-navbar.navbar-expand-lg.fixed-top,html body.ocf-sub .top-nav-collapse{box-shadow:none !important}
+body.ocf-sub #speakers,body.ocf-sub .team-page{padding-top:106px}

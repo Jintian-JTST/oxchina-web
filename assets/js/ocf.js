@@ -99,55 +99,75 @@
     paintNav();
   }
   if (s1 && !reduce && window.matchMedia('(pointer:fine)').matches) {
+    /* Bottom of the content is an elastic edge. Pulling past it drags the red screen in with
+       iOS-style rubber-band resistance b = (1 - 1/(x*c/d + 1)) * d (c = 0.55, d = viewport height).
+       Let go before COMMIT and a critically damped spring returns you to the edge; keep pulling
+       past COMMIT and the spring carries you onto the red page. */
     var list = s2 ? [s1, s2] : [s1];
-    var GAP = 140;            // ms of silence that ends a wheel gesture (inertia events arrive ~16ms apart)
-    var HILL = 280;           // wheel travel needed to push through the bottom of the page into the red screen
-    var lockUntil = 0, settling = false, lastWheel = 0;
-    var upAcc = 0, upT = 0, hillAcc = 0, hillT = 0, hillReady = false;
-    var glide = function (y, now) { lockUntil = now + 820; settling = true; hillReady = false; hillAcc = 0; window.scrollBy({ top: y, behavior: 'smooth' }); };
+    var C = 0.55, COMMIT = 0.24, RELEASE = 150, GAP = 150;
+    var mode = 'idle', x = 0, relT = 0, raf = 0, lastWheel = 0, lockUntil = 0, settling = false, upAcc = 0, upT = 0;
+    var absTop = function (el) { return el.getBoundingClientRect().top + window.pageYOffset; };
+    var edgeY = function () { return absTop(s1) - window.innerHeight; };
+    var rb = function (v) { var d = window.innerHeight; return (1 - 1 / (v * C / d + 1)) * d; };
+    var unrb = function (b) { var d = window.innerHeight; b = Math.min(b, d * 0.98); return (d / C) * (b / (d - b)); };
+    var jump = function (y) { window.scrollTo({ top: y, behavior: 'instant' }); };
+    var stop = function () { if (raf) cancelAnimationFrame(raf); raf = 0; };
+    /* critically damped spring (mass 1, stiffness K, damping 2*sqrt(K)) from the current scroll to target */
+    var spring = function (target, K, done) {
+      stop();
+      var pos = window.pageYOffset, vel = 0, last = performance.now(), D = 2 * Math.sqrt(K);
+      var step = function () {
+        var t = performance.now(), dt = Math.max(0, Math.min(0.032, (t - last) / 1000)); last = t;
+        vel += (-K * (pos - target) - D * vel) * dt; pos += vel * dt;
+        if (Math.abs(pos - target) < 0.5 && Math.abs(vel) < 8) { jump(target); raf = 0; if (done) done(); return; }
+        jump(pos); raf = requestAnimationFrame(step);
+      };
+      raf = requestAnimationFrame(step);
+    };
+    var springBack = function () { mode = 'back'; spring(edgeY(), 260, function () { mode = 'idle'; x = 0; }); };
+    var commit = function (target) {
+      clearTimeout(relT); mode = 'commit'; x = 0;
+      spring(target, 120, function () { mode = 'idle'; settling = true; lockUntil = Date.now() + 250; });
+    };
+    var glide = function (y) { commit(window.pageYOffset + y); };
     window.addEventListener('wheel', function (e) {
       if (e.ctrlKey || Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
-      var now = Date.now(), vh = window.innerHeight, i, top, dy = e.deltaY;
+      var now = Date.now(), dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1);
       var gap = now - lastWheel; lastWheel = now;
-      if (now < lockUntil) { e.preventDefault(); return; }
-      if (settling) {                       // swallow the tail of the previous gesture; a pause starts a new one
-        if (gap > GAP) settling = false; else { e.preventDefault(); return; }
-      }
-      var cur = -1;
+      if (mode === 'commit' || now < lockUntil) { e.preventDefault(); return; }
+      if (settling) { if (gap > GAP) settling = false; else { e.preventDefault(); return; } }   // swallow the inertia tail
+      var cur = -1, i;
       for (i = 0; i < list.length; i++) if (Math.abs(list[i].getBoundingClientRect().top) <= 6) cur = i;
-      var t1 = s1.getBoundingClientRect().top;
-      if (dy > 0) {
-        if (cur >= 0) {
-          if (cur + 1 < list.length) { e.preventDefault(); glide(list[cur + 1].getBoundingClientRect().top, now); }
-          return;
-        }
-        if (HOME) {
-          for (i = 0; i < list.length; i++) {
-            top = list[i].getBoundingClientRect().top;
-            if (top > 6 && top < vh * 0.85) { e.preventDefault(); glide(top, now); return; }
-          }
-          return;
-        }
-        /* inner pages: a hill at the bottom of the page content */
-        if (t1 > vh + 1 && t1 - dy <= vh) {           // would run past the bottom: stop exactly on the hill
-          e.preventDefault(); window.scrollBy(0, t1 - vh); hillReady = false; hillAcc = 0; return;
-        }
-        if (t1 > 1 && t1 <= vh + 1) {
+      if (mode === 'back') {
+        if (dy < 0) { stop(); mode = 'idle'; x = 0; }
+        else if (gap <= GAP) { e.preventDefault(); return; }              // tail of the released gesture
+        else { stop(); mode = 'pull'; x = unrb(Math.max(0, window.pageYOffset - edgeY())); }  // grab it again mid-bounce
+      }
+      if (mode === 'pull' || (dy > 0 && cur < 0)) {
+        var edge = edgeY(), y = window.pageYOffset;
+        if (mode !== 'pull') {
+          if (y + dy < edge - 1) return;                                   // ordinary scrolling above the edge
+          mode = 'pull'; x = Math.max(0, y + dy - edge); if (y < edge) jump(edge);
           e.preventDefault();
-          if (!hillReady) { if (gap > GAP) hillReady = true; else return; }
-          if (now - hillT > 380) hillAcc = 0;
-          hillT = now; hillAcc += dy;
-          if (hillAcc >= HILL) { hillAcc = 0; glide(t1, now); }
-          return;
+        } else {
+          e.preventDefault(); x += dy;
+          if (x <= 0) { x = 0; mode = 'idle'; jump(edge); return; }
         }
-      } else if (dy < 0) {
-        if (cur >= 0) {
-          if (now - upT > 380) upAcc = 0;
-          upT = now; upAcc += -dy;
-          if (upAcc < 240) { e.preventDefault(); return; }
-          upAcc = 0;
-          if (cur > 0) { e.preventDefault(); glide(list[cur - 1].getBoundingClientRect().top, now); }
-        } else { hillReady = false; hillAcc = 0; }
+        var b = rb(x); jump(edge + b);
+        if (b >= COMMIT * window.innerHeight) { commit(edge + window.innerHeight); return; }
+        clearTimeout(relT); relT = setTimeout(function () { if (mode === 'pull') springBack(); }, RELEASE);
+        return;
+      }
+      if (dy > 0 && cur >= 0) {
+        if (cur + 1 < list.length) { e.preventDefault(); glide(list[cur + 1].getBoundingClientRect().top); }
+        return;
+      }
+      if (dy < 0 && cur >= 0) {
+        if (now - upT > 380) upAcc = 0;
+        upT = now; upAcc += -dy;
+        if (upAcc < 240) { e.preventDefault(); return; }
+        upAcc = 0;
+        if (cur > 0) { e.preventDefault(); glide(list[cur - 1].getBoundingClientRect().top); }
       }
     }, { passive: false });
   }

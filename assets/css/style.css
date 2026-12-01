@@ -452,3 +452,9 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 @media (max-width:575px){.ppl-grid-7 .ppl{width:33.3333%}.ppl-grid-7 .ppl-card h3{font-size:.82rem}.ppl-grid-7 .ppl-card p{font-size:10.5px}}
 
 .team-page .ppl-card{cursor:default}.team-page .ppl-card:hover .ppl-img{box-shadow:0 12px 26px rgba(96,8,7,.15);transform:translateY(-3px)}
+
+/* popups: plain fade + lift in, no corner swirl, no close button (click outside / Esc closes) */
+.popup{transition:opacity .28s ease,visibility .28s ease;cursor:pointer}
+.popup-inner{bottom:auto !important;right:auto !important;transform:translateY(18px) scale(.97) !important;opacity:0;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .28s ease !important;cursor:auto}
+.popup:target .popup-inner{transform:none !important;opacity:1}
+.popup__close{display:none !important}

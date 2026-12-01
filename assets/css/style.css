@@ -450,3 +450,5 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 .ppl-grid-7 .ppl{width:14.2857%}.ppl-grid-7 .ppl-card h3{font-size:.88rem}.ppl-grid-7 .ppl-card p{font-size:11px}
 @media (max-width:991px){.ppl-grid-7 .ppl{width:25%}}
 @media (max-width:575px){.ppl-grid-7 .ppl{width:33.3333%}.ppl-grid-7 .ppl-card h3{font-size:.82rem}.ppl-grid-7 .ppl-card p{font-size:10.5px}}
+
+.team-page .ppl-card{cursor:default}.team-page .ppl-card:hover .ppl-img{box-shadow:0 12px 26px rgba(96,8,7,.15);transform:translateY(-3px)}

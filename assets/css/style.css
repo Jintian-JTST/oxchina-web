@@ -446,3 +446,7 @@ html body .scrolling-navbar.on-red .logo-w{opacity:1}
 
 /* v8: registration note */
 .ocf-cta-note{text-align:center;font-size:14px;letter-spacing:.04em;color:#777;margin:14px 0 0}
+
+.ppl-grid-7 .ppl{width:14.2857%}.ppl-grid-7 .ppl-card h3{font-size:.88rem}.ppl-grid-7 .ppl-card p{font-size:11px}
+@media (max-width:991px){.ppl-grid-7 .ppl{width:25%}}
+@media (max-width:575px){.ppl-grid-7 .ppl{width:33.3333%}.ppl-grid-7 .ppl-card h3{font-size:.82rem}.ppl-grid-7 .ppl-card p{font-size:10.5px}}

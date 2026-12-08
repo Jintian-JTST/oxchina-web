@@ -2,11 +2,8 @@
   
   "use strict";  
 
-  $(window).on('load', function() {
+  $(function() {
 
-  /*Page Loader active
-    ========================================================*/
-    $('#preloader').fadeOut();
 
   // Sticky Nav
     $(window).on('scroll', function() {
@@ -86,6 +83,16 @@
 	);
 });      
 
+
+  /* fetch the neighbouring slide's lazy photo before it is needed */
+  $(function () {
+    var warm = function (c) {
+      var $i = $(c).find('.carousel-item'), n = $i.index($i.filter('.active'));
+      $i.eq((n + 1) % $i.length).find('img').attr('loading', 'eager');
+    };
+    $('.carousel').on('slid.bs.carousel', function () { warm(this); });
+    $(window).on('load', function () { $('.carousel').not('.his-car').each(function () { warm(this); }); });
+  });
 
   /* v3: swipe and photo counter for carousels */
   $(function () {
